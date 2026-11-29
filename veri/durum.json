@@ -158,12 +158,12 @@
   "tv-65p8k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 44999.0,
-   "son_fiyat": 52972.97,
+   "son_fiyat": 52834.25,
    "son": {
-    "fiyat": 52972.97,
-    "satici": "Hepsiburada/ymt ev aletleri",
-    "link": "https://www.hepsiburada.com/tcl-65p8k-65-165-ekran-uydu-alicili-4k-ultra-hd-google-qled-tv-p-HBCV00009H5BFO?magaza=ymt%20ev%20aletleri",
-    "guvenli": 52972.97
+    "fiyat": 52834.25,
+    "satici": "Hepsiburada/BUĞRA İNTERNET HİZMETLERİ",
+    "link": "https://www.hepsiburada.com/tcl-65p8k-65-165-ekran-uydu-alicili-4k-ultra-hd-google-qled-tv-p-HBCV00009H5BFO?magaza=BU%C4%9ERA%20%C4%B0NTERNET%20H%C4%B0ZMETLER%C4%B0",
+    "guvenli": 52834.25
    },
    "karar": "normal",
    "ist": {
@@ -180,8 +180,8 @@
    "son_fiyat": 48998.7,
    "son": {
     "fiyat": 48998.7,
-    "satici": "Hepsiburada/Hepsiburada",
-    "link": "https://www.hepsiburada.com/iffalcon-65u95a-65-165-ekran-uydu-alicili-4k-ultra-hd-google-smart-miniled-tv-p-HBCV0000C4Q9BH?magaza=Hepsiburada",
+    "satici": "Amazon Türkiye",
+    "link": "https://www.amazon.com.tr/dp/B0GGB9NL4W?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
     "guvenli": 48998.7
    },
    "karar": "bekle",
@@ -753,8 +753,8 @@
    "son_fiyat": 4399.0,
    "son": {
     "fiyat": 4399.0,
-    "satici": "n11/mediamarkt",
-    "link": "https://www.n11.com/urun/philips-dst751080-azur-7500-serisi-3200-w-buharli-utu-30594318?magaza=mediamarkt&renk=lacivert",
+    "satici": "Amazon Türkiye/Makroreyon",
+    "link": "https://www.amazon.com.tr/dp/B0BRNFKD8P?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
     "guvenli": 4399.0
    },
    "karar": "normal",
