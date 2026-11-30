@@ -69,7 +69,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 48930.0,
+    "normal": 48997.115000000005,
     "dip90": 43183.6,
     "dip180": 45307.83,
     "dip180_ay": "Ağu 2026",
@@ -79,21 +79,22 @@
   "tv-55c6k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 49979.02,
-   "son_fiyat": 62499.99,
+   "son_fiyat": 53999.0,
    "son": {
-    "fiyat": 62499.99,
-    "satici": "idefix/Teknosepeti",
-    "link": "https://www.idefix.com/tcl-55c6k-4k-uhd-qd-miniled-55-144hz-google-tv-p-12342665?vendorId=1476",
-    "guvenli": 62499.99
+    "fiyat": 53999.0,
+    "satici": "idefix/Tek In Tech",
+    "link": "https://www.idefix.com/tcl-55c6k-4k-uhd-qd-miniled-55-144hz-google-tv-p-12342665?vendorId=20644",
+    "guvenli": 53999.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 50274.485,
+    "normal": 50314.8,
     "dip90": 45600.0,
     "dip180": 41472.0,
     "dip180_ay": "Tem 2026",
     "gun": 180
-   }
+   },
+   "son_bildirim": 53999.0
   },
   "tv-55s85h": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
@@ -108,26 +109,26 @@
    "karar": "al",
    "ist": {
     "normal": 69999.0,
-    "dip90": 65144.31,
+    "dip90": 64385.12,
     "dip180": 65999.0,
     "dip180_ay": "Kas 2026",
-    "gun": 161
+    "gun": 162
    },
    "son_bildirim": 65699.1
   },
   "tv-65t8d": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 50999.0,
-   "son_fiyat": 70929.24,
+   "son_fiyat": 70199.1,
    "son": {
-    "fiyat": 70929.24,
-    "satici": "Pazarama/Emc Bilişim ve Teknoloji",
-    "link": "https://www.pazarama.com/tcl-65t8d-televizyon-qled-4k-google-tv-6937574838835-p-6937574838835?magaza=emc-bilisim-ve-teknoloji",
-    "guvenli": 70929.24
+    "fiyat": 70199.1,
+    "satici": "Pazarama/KAFKASDA",
+    "link": "https://www.pazarama.com/tcl-65t8d-televizyon-qled-4k-google-tv-6937574838835-p-6937574838835?magaza=kafkasda",
+    "guvenli": 70199.1
    },
    "karar": "normal",
    "ist": {
-    "normal": 69613.32,
+    "normal": 69699.0,
     "dip90": 50999.0,
     "dip180": 48999.0,
     "dip180_ay": "Ağu 2026",
@@ -150,7 +151,7 @@
     "dip90": 44771.73,
     "dip180": 41999.0,
     "dip180_ay": "Ağu 2026",
-    "gun": 171
+    "gun": 172
    },
    "son_bildirim": 44771.73
   },
@@ -204,7 +205,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 59999.0,
+    "normal": 60093.75,
     "dip90": 54125.13,
     "dip180": 51998.0,
     "dip180_ay": "Eyl 2026",
@@ -266,7 +267,7 @@
     "dip90": 76186.0,
     "dip180": 77021.0,
     "dip180_ay": "Ağu 2026",
-    "gun": 161
+    "gun": 162
    }
   },
   "cm-beko-cmxd9100": {
@@ -285,7 +286,7 @@
     "dip90": 22288.0,
     "dip180": 21998.0,
     "dip180_ay": "Tem 2026",
-    "gun": 178
+    "gun": 179
    }
   },
   "cm-arcelik-9100dmx": {
@@ -300,7 +301,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 26939.114999999998,
+    "normal": 27095.15,
     "dip90": 24023.04,
     "dip180": 21897.0,
     "dip180_ay": "Haz 2026",
@@ -395,7 +396,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 31215.559999999998,
+    "normal": 31350.64,
     "dip90": 30316.6,
     "dip180": 27000.0,
     "dip180_ay": "Ağu 2026",
@@ -414,9 +415,9 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 38228.4,
+    "normal": 38446.8,
     "dip90": 33700.0,
-    "dip180": 33363.0,
+    "dip180": 33700.0,
     "dip180_ay": "Eyl 2026",
     "gun": 180
    }
@@ -433,7 +434,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 49999.0,
+    "normal": 50198.6,
     "dip90": 35999.0,
     "dip180": 35999.0,
     "dip180_ay": "Haz 2026",
@@ -453,7 +454,7 @@
    "karar": "normal",
    "ist": {
     "normal": 33884.955,
-    "dip90": 31299.0,
+    "dip90": 31859.1,
     "dip180": 29781.22,
     "dip180_ay": "Tem 2026",
     "gun": 180
@@ -471,7 +472,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 26569.05,
+    "normal": 26598.0,
     "dip90": 24799.0,
     "dip180": 22599.0,
     "dip180_ay": "Haz 2026",
@@ -494,7 +495,7 @@
     "dip90": 15949.55,
     "dip180": 14524.2,
     "dip180_ay": "Tem 2026",
-    "gun": 176
+    "gun": 177
    }
   },
   "km-grundig-gdh9655": {
@@ -509,7 +510,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 22252.010000000002,
+    "normal": 22499.0,
     "dip90": 19999.89,
     "dip180": 16999.0,
     "dip180_ay": "Tem 2026",
@@ -528,8 +529,8 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 24920.0,
-    "dip90": 21901.0,
+    "normal": 25000.0,
+    "dip90": 22017.6,
     "dip180": 20313.0,
     "dip180_ay": "Ağu 2026",
     "gun": 180
@@ -538,16 +539,16 @@
   "km-arcelik-901kmp": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 31022.4,
-   "son_fiyat": 32499.0,
+   "son_fiyat": 34150.2,
    "son": {
-    "fiyat": 32499.0,
-    "satici": "Hepsiburada/Emre Pazarlama",
-    "link": "https://www.hepsiburada.com/arcelik-901-kmp-i-9-kg-kurutma-makinesi-p-HBCV000082VPEZ?magaza=Emre%20Pazarlama",
-    "guvenli": 32499.0
+    "fiyat": 34150.2,
+    "satici": "Hepsiburada/YAŞAR MOBİLYA DAYANIKLI T",
+    "link": "https://www.hepsiburada.com/arcelik-901-kmp-i-9-kg-kurutma-makinesi-p-HBCV000082VPEZ?magaza=YA%C5%9EAR%20MOB%C4%B0LYA%20DAYANIKLI%20T%C3%9CKET%C4%B0M%20MALLARI",
+    "guvenli": 34150.2
    },
    "karar": "normal",
    "ist": {
-    "normal": 30249.0,
+    "normal": 30324.0,
     "dip90": 28028.0,
     "dip180": 26908.2,
     "dip180_ay": "Ağu 2026",
@@ -585,8 +586,8 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 34422.4,
-    "dip90": 32749.2,
+    "normal": 34570.205,
+    "dip90": 32769.0,
     "dip180": 29796.72,
     "dip180_ay": "Haz 2026",
     "gun": 180
@@ -625,8 +626,8 @@
    "ist": {
     "normal": 42073.02,
     "dip90": 39013.92,
-    "dip180": 34516.35,
-    "dip180_ay": "Tem 2026",
+    "dip180": 34698.0,
+    "dip180_ay": "Haz 2026",
     "gun": 180
    },
    "son_bildirim": 39149.1
@@ -681,7 +682,7 @@
    },
    "karar": "bekle",
    "ist": {
-    "normal": 34405.44,
+    "normal": 34402.29,
     "dip90": 28997.0,
     "dip180": 29759.04,
     "dip180_ay": "Kas 2026",
@@ -702,7 +703,7 @@
    "ist": {
     "normal": 27779.0,
     "dip90": 26548.05,
-    "dip180": 26779.0,
+    "dip180": 26644.5,
     "dip180_ay": "Kas 2026",
     "gun": 180
    }
@@ -806,7 +807,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 10903.994999999999,
+    "normal": 10853.994999999999,
     "dip90": 9799.0,
     "dip180": 8672.02,
     "dip180_ay": "Haz 2026",
