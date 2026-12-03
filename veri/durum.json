@@ -23,12 +23,12 @@
   "tv-55p8k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 36479.05,
-   "son_fiyat": 39396.95,
+   "son_fiyat": 38956.5,
    "son": {
-    "fiyat": 39396.95,
+    "fiyat": 38956.5,
     "satici": "idefix/F2GTech",
     "link": "https://www.idefix.com/tcl-55p8k-55-qled-tv-p-14318914?vendorId=1934",
-    "guvenli": 39396.95
+    "guvenli": 38956.5
    },
    "karar": "normal",
    "ist": {
@@ -42,36 +42,35 @@
   "tv-55t8d": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 35899.2,
-   "son_fiyat": 48499.03,
+   "son_fiyat": 59999.0,
    "son": {
-    "fiyat": 48499.03,
-    "satici": "Hepsiburada/Aztech",
-    "link": "https://www.hepsiburada.com/tcl-55t8d-55-inc-139-ekran-dimming-qd-miniled-gtv-p-HBCV0000JM804U?magaza=Aztech",
-    "guvenli": 48499.03
+    "fiyat": 59999.0,
+    "satici": "MediaMarkt",
+    "link": "https://www.mediamarkt.com.tr/tr/product/_tcl-tcl-55t8d-55-inc-139-ekran-dimming-g-gtv-qd-miniled-tv-1255445.html",
+    "guvenli": 59999.0
    },
-   "karar": "bekle",
+   "karar": "normal",
    "ist": {
     "normal": 50999.0,
     "dip90": 37999.0,
     "dip180": 35999.0,
     "dip180_ay": "Tem 2026",
     "gun": 180
-   },
-   "son_bildirim": 48499.03
+   }
   },
   "tv-55qn70f": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 47339.0,
-   "son_fiyat": 51005.0,
+   "son_fiyat": 52499.0,
    "son": {
-    "fiyat": 51005.0,
-    "satici": "Trendyol/Marka Beyaz",
-    "link": "https://www.trendyol.com/samsung/55-qn70f-4k-vision-ai-smart-tv-p-954423089?merchantId=108107",
-    "guvenli": 51005.0
+    "fiyat": 52499.0,
+    "satici": "A101",
+    "link": "https://www.a101.com.tr/elektronik/samsung-55qn70f-55-4k-ultra-hd-139-ekran-uydu-alicili-smart-neo-qled-tv_p-26069647",
+    "guvenli": 52499.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 48997.115000000005,
+    "normal": 49061.215,
     "dip90": 44927.14,
     "dip180": 45307.83,
     "dip180_ay": "Ağu 2026",
@@ -81,16 +80,16 @@
   "tv-55c6k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 49979.02,
-   "son_fiyat": 54561.49,
+   "son_fiyat": 55123.98,
    "son": {
-    "fiyat": 54561.49,
+    "fiyat": 55123.98,
     "satici": "idefix/Tek In Tech",
     "link": "https://www.idefix.com/tcl-55c6k-4k-uhd-qd-miniled-55-144hz-google-tv-p-12342665?vendorId=20644",
-    "guvenli": 54561.49
+    "guvenli": 55123.98
    },
    "karar": "normal",
    "ist": {
-    "normal": 50569.5,
+    "normal": 50821.375,
     "dip90": 45600.0,
     "dip180": 41472.0,
     "dip180_ay": "Tem 2026",
@@ -101,12 +100,12 @@
   "tv-55s85h": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 64385.12,
-   "son_fiyat": 72088.38,
+   "son_fiyat": 69349.0,
    "son": {
-    "fiyat": 72088.38,
-    "satici": "Hepsiburada/Teknofish",
-    "link": "https://www.hepsiburada.com/samsung-55s85h-55-140-ekran-uydu-alicili-4k-ultra-hd-smart-oled-tv-p-HBCV0000FTKP3I?magaza=Teknofish",
-    "guvenli": 72088.38
+    "fiyat": 69349.0,
+    "satici": "Azudio.com",
+    "link": "https://www.azudio.com/samsung-55s85h-4k-ultra-hd-55-140-ekran-uydu-alicili-smart-oled-tv-7228",
+    "guvenli": 69349.0
    },
    "karar": "normal",
    "ist": {
@@ -114,28 +113,27 @@
     "dip90": 64385.12,
     "dip180": 65999.0,
     "dip180_ay": "Kas 2026",
-    "gun": 164
+    "gun": 165
    }
   },
   "tv-65t8d": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 50999.0,
-   "son_fiyat": 59999.0,
+   "son_fiyat": 69749.0,
    "son": {
-    "fiyat": 59999.0,
-    "satici": "Trendyol/Trendyol",
-    "link": "https://www.trendyol.com/tcl/65t8d-65-inc-4k-uhd-uydu-alicili-google-smart-qd-miniled-dimming-tv-p-1142677070?merchantId=968",
-    "guvenli": 59999.0
+    "fiyat": 69749.0,
+    "satici": "Amazon Türkiye/EMC BİLİŞİM VE TEKNOLOJİ",
+    "link": "https://www.amazon.com.tr/dp/B0H1NV79T2?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+    "guvenli": 69749.0
    },
-   "karar": "bekle",
+   "karar": "normal",
    "ist": {
     "normal": 69699.0,
     "dip90": 50999.0,
     "dip180": 48999.0,
     "dip180_ay": "Ağu 2026",
     "gun": 180
-   },
-   "son_bildirim": 61639.08
+   }
   },
   "tv-nextstar65": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
@@ -143,8 +141,8 @@
    "son_fiyat": 44999.0,
    "son": {
     "fiyat": 44999.0,
-    "satici": "Hepsiburada/Next&NextStar",
-    "link": "https://www.hepsiburada.com/nextstar-ye-65idwp14-65-165-ekran-uydu-alicili-4k-ultra-hd-google-smart-miniled-tv-p-HBCV0000CZBITW?magaza=Next&NextStar",
+    "satici": "Amazon Türkiye",
+    "link": "https://www.amazon.com.tr/dp/B0GR4VFHJ7?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
     "guvenli": 44999.0
    },
    "karar": "al",
@@ -153,19 +151,19 @@
     "dip90": 44771.73,
     "dip180": 41999.0,
     "dip180_ay": "Ağu 2026",
-    "gun": 174
+    "gun": 175
    },
    "son_bildirim": 44771.73
   },
   "tv-65p8k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 44999.0,
-   "son_fiyat": 53889.71,
+   "son_fiyat": 59799.08,
    "son": {
-    "fiyat": 53889.71,
-    "satici": "Hepsiburada/Teknolojiankara",
-    "link": "https://www.hepsiburada.com/tcl-65p8k-65-165-ekran-uydu-alicili-4k-ultra-hd-google-qled-tv-p-HBCV00009H5BFO?magaza=Teknolojiankara",
-    "guvenli": 53889.71
+    "fiyat": 59799.08,
+    "satici": "n11/dogubankbilisim",
+    "link": "https://www.n11.com/urun/tcl-65p8k-65-4k-uhd-google-led-tv-89363623?magaza=dogubankbilisim",
+    "guvenli": 59799.08
    },
    "karar": "normal",
    "ist": {
@@ -173,22 +171,22 @@
     "dip90": 43930.0,
     "dip180": 42499.0,
     "dip180_ay": "Tem 2026",
-    "gun": 177
+    "gun": 178
    }
   },
   "tv-65u95a": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 45999.0,
-   "son_fiyat": 53999.0,
+   "son_fiyat": 55999.0,
    "son": {
-    "fiyat": 53999.0,
+    "fiyat": 55999.0,
     "satici": "Trendyol/Trendyol",
     "link": "https://www.trendyol.com/iffalcon/65u95a-65-inc-akilli-tv-qd-mini-led-google-tv-144hz-yenileme-hizi-2026-model-p-1083670642?merchantId=968",
-    "guvenli": 53999.0
+    "guvenli": 55999.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 51148.975000000006,
+    "normal": 51088.985,
     "dip90": 45599.05,
     "dip180": 46999.0,
     "dip180_ay": "Eyl 2026",
@@ -198,16 +196,16 @@
   "tv-65c6k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 59959.58,
-   "son_fiyat": 63359.01,
+   "son_fiyat": 63358.56,
    "son": {
-    "fiyat": 63359.01,
-    "satici": "idefix/teknolojiankara",
-    "link": "https://www.idefix.com/tcl-65c6k-4k-uhd-qd-miniled-65-144hz-google-tv-p-12342669?vendorId=406",
-    "guvenli": 63359.01
+    "fiyat": 63358.56,
+    "satici": "n11/teknolojiankara",
+    "link": "https://www.n11.com/urun/tcl-65c6k-4k-uhd-qd-miniled-65-144hz-google-tv-91634106?magaza=teknolojiankara",
+    "guvenli": 63358.56
    },
    "karar": "normal",
    "ist": {
-    "normal": 60188.5,
+    "normal": 60318.785,
     "dip90": 54125.13,
     "dip180": 51998.0,
     "dip180_ay": "Eyl 2026",
@@ -237,12 +235,12 @@
   "tv-65c7l": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 82255.03,
-   "son_fiyat": 105083.32,
+   "son_fiyat": 106166.65,
    "son": {
-    "fiyat": 105083.32,
+    "fiyat": 106166.65,
     "satici": "idefix/Teknosepeti",
     "link": "https://www.idefix.com/tcl-65c7l-4k-ultra-hd-65-165-ekran-uydu-alicili-google-smart-sqd-mini-led-tv-p-28947547?vendorId=1476",
-    "guvenli": 105083.32
+    "guvenli": 106166.65
    },
    "karar": "normal",
    "ist": {
@@ -265,11 +263,11 @@
    },
    "karar": "bekle",
    "ist": {
-    "normal": 92325.325,
+    "normal": 92054.075,
     "dip90": 76186.0,
     "dip180": 77021.0,
     "dip180_ay": "Ağu 2026",
-    "gun": 164
+    "gun": 165
    }
   },
   "cm-beko-cmxd9100": {
@@ -399,7 +397,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 31352.28,
+    "normal": 31375.64,
     "dip90": 30317.71,
     "dip180": 27000.0,
     "dip180_ay": "Ağu 2026",
@@ -428,12 +426,12 @@
   "cm-siemens-wg52a2z0tr": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 50398.2,
-   "son_fiyat": 52079.07,
+   "son_fiyat": 57659.07,
    "son": {
-    "fiyat": 52079.07,
+    "fiyat": 57659.07,
     "satici": "Hepsiburada/SmartTek",
     "link": "https://www.hepsiburada.com/siemens-1200-devir-10-kg-yikama-kapasiteli-camasir-makinesi-a-enerji-sinifi-ile-guclu-performans-wg52a2z0tr-p-HBCV0000548AKQ?magaza=SmartTek",
-    "guvenli": 52079.07
+    "guvenli": 57659.07
    },
    "karar": "normal",
    "ist": {
@@ -447,17 +445,17 @@
   "cm-siemens-wg52a203tr": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 31859.1,
-   "son_fiyat": 35499.0,
+   "son_fiyat": 34198.0,
    "son": {
-    "fiyat": 35499.0,
-    "satici": "idefix/Hepsifırsat",
-    "link": "https://www.idefix.com/siemens-wg52a203tr-1200-devir-10-kg-camasir-makinesi-p-24237294?vendorId=1467",
-    "guvenli": 35499.0
+    "fiyat": 34198.0,
+    "satici": "n11/kapidakifirsat",
+    "link": "https://www.n11.com/urun/siemens-wg52a203tr-iq300-1200-devir-10-kg-camasir-makinesi-124141333?magaza=kapidakifirsat",
+    "guvenli": 34898.0
    },
    "karar": "normal",
    "ist": {
     "normal": 33903.0,
-    "dip90": 31949.25,
+    "dip90": 32093.82,
     "dip180": 29798.0,
     "dip180_ay": "Tem 2026",
     "gun": 180
@@ -478,7 +476,7 @@
     "normal": 26745.0,
     "dip90": 24799.0,
     "dip180": 22599.0,
-    "dip180_ay": "Haz 2026",
+    "dip180_ay": "Tem 2026",
     "gun": 180
    }
   },
@@ -494,11 +492,11 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 16709.97,
+    "normal": 16826.550000000003,
     "dip90": 15949.55,
     "dip180": 14524.2,
     "dip180_ay": "Tem 2026",
-    "gun": 179
+    "gun": 180
    }
   },
   "km-grundig-gdh9655": {
@@ -513,7 +511,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 22748.85,
+    "normal": 22998.6,
     "dip90": 19999.89,
     "dip180": 16999.0,
     "dip180_ay": "Tem 2026",
@@ -532,7 +530,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 25022.08,
+    "normal": 25055.77,
     "dip90": 22017.6,
     "dip180": 20399.0,
     "dip180_ay": "Ağu 2026",
@@ -542,12 +540,12 @@
   "km-arcelik-901kmp": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 31022.4,
-   "son_fiyat": 35736.18,
+   "son_fiyat": 33514.68,
    "son": {
-    "fiyat": 35736.18,
-    "satici": "Pazarama/ERHAN GÜLENER",
-    "link": "https://www.pazarama.com/arcelik-901-kmp-i-9-kg-camasir-kurutma-makinesi-p-8690769049895?magaza=erhan-gulener",
-    "guvenli": 35736.18
+    "fiyat": 33514.68,
+    "satici": "Pazarama/Emre Pazarlama",
+    "link": "https://www.pazarama.com/arcelik-901-kmp-i-kurutma-makinesi-p-7188270150?magaza=emre-pazarlama",
+    "guvenli": 33514.68
    },
    "karar": "normal",
    "ist": {
@@ -561,12 +559,12 @@
   "km-arcelik-900kmx": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 24999.0,
-   "son_fiyat": 31840.9,
+   "son_fiyat": 31740.0,
    "son": {
-    "fiyat": 31840.9,
-    "satici": "idefix/KARABAĞ TİCARET",
-    "link": "https://www.idefix.com/arcelik-900-kmx-s-kurutma-makinesi-p-8631073?vendorId=26467",
-    "guvenli": 31840.9
+    "fiyat": 31740.0,
+    "satici": "n11/karabagticaret",
+    "link": "https://www.n11.com/urun/arcelik-900-kmx-s-9-kg-isi-pompali-camasir-kurutma-makinesi-50970881?magaza=karabagticaret",
+    "guvenli": 31740.0
    },
    "karar": "normal",
    "ist": {
@@ -589,28 +587,28 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 34818.205,
+    "normal": 34958.2,
     "dip90": 32769.0,
     "dip180": 29987.26,
     "dip180_ay": "Haz 2026",
-    "gun": 179
+    "gun": 180
    }
   },
   "km-siemens-wq42a201tr": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 29949.0,
-   "son_fiyat": 35479.5,
+   "son_fiyat": 35476.0,
    "son": {
-    "fiyat": 35479.5,
+    "fiyat": 35476.0,
     "satici": "Hepsiburada/Sigma Elektronik",
     "link": "https://www.hepsiburada.com/siemens-wq42a201tr-iq300-isi-pompali-kurutma-makinesi-9-kg-beyaz-p-HBCV0000ADPRH0?magaza=Sigma%20Elektronik",
-    "guvenli": 35479.5
+    "guvenli": 35476.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 35364.96,
+    "normal": 35369.1,
     "dip90": 32521.5,
-    "dip180": 29429.1,
+    "dip180": 29592.4,
     "dip180_ay": "Haz 2026",
     "gun": 180
    }
@@ -618,12 +616,12 @@
   "km-siemens-wq43j2c0tr": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 39149.1,
-   "son_fiyat": 41663.07,
+   "son_fiyat": 41431.5,
    "son": {
-    "fiyat": 41663.07,
-    "satici": "Hepsiburada/KERİMOĞLU TEKNOLOJİ",
-    "link": "https://www.hepsiburada.com/siemens-wq43j2c0tr-iq500-isi-pompali-kurutma-makinesi-9-kg-p-HBCV0000B2EHLB?magaza=KER%C4%B0MO%C4%9ELU%20TEKNOLOJ%C4%B0",
-    "guvenli": 41663.07
+    "fiyat": 41431.5,
+    "satici": "Hepsiburada/Sigma Elektronik",
+    "link": "https://www.hepsiburada.com/siemens-wq43j2c0tr-iq500-isi-pompali-kurutma-makinesi-9-kg-p-HBCV0000B2EHLB?magaza=Sigma%20Elektronik",
+    "guvenli": 41431.5
    },
    "karar": "normal",
    "ist": {
@@ -637,16 +635,16 @@
   "bm-profilo-bms521v1": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 25629.45,
-   "son_fiyat": 26599.0,
+   "son_fiyat": 26596.28,
    "son": {
-    "fiyat": 26599.0,
+    "fiyat": 26596.28,
     "satici": "idefix/Mk Konuk Ticaret",
     "link": "https://www.idefix.com/profilo-bms521v1-6-programli-bulasik-makinesi-p-5986060?vendorId=23747",
-    "guvenli": 26599.0
+    "guvenli": 26596.28
    },
    "karar": "normal",
    "ist": {
-    "normal": 26179.325,
+    "normal": 26247.4,
     "dip90": 25049.0,
     "dip180": 20387.2,
     "dip180_ay": "Haz 2026",
@@ -656,12 +654,12 @@
   "bm-bosch-sms8ydi82t": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 51668.1,
-   "son_fiyat": 58700.0,
+   "son_fiyat": 57959.08,
    "son": {
-    "fiyat": 58700.0,
-    "satici": "Koçtaş/Yılmazev",
-    "link": "https://www.koctas.com.tr/bosch-sms8ydi82t-8-programli-bulasik-makinesi/p/5000291902?shop=4858",
-    "guvenli": 58700.0
+    "fiyat": 57959.08,
+    "satici": "n11/kea-ev-aletleri",
+    "link": "https://www.n11.com/urun/bosch-sms8ydi82t-8-programli-13-kisilik-bulasik-makinesi-37333174?magaza=kea-ev-aletleri",
+    "guvenli": 57959.08
    },
    "karar": "normal",
    "ist": {
@@ -675,16 +673,16 @@
   "sp-dyson-v15-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 30069.03,
-   "son_fiyat": 34523.0,
+   "son_fiyat": 32999.0,
    "son": {
-    "fiyat": 34523.0,
-    "satici": "Trendyol/SATÜRN",
-    "link": "https://www.trendyol.com/dyson/v15-detect-absolute-kablosuz-supurge-p-1163415844?merchantId=514600",
-    "guvenli": 34523.0
+    "fiyat": 32999.0,
+    "satici": "Trendyol/Dyson Türkiye",
+    "link": "https://www.trendyol.com/dyson/v15-detect-absolute-kablosuz-supurge-detayli-temizlik-seti-p-1217037689?merchantId=117947",
+    "guvenli": 32999.0
    },
-   "karar": "normal",
+   "karar": "bekle",
    "ist": {
-    "normal": 34280.775,
+    "normal": 34079.705,
     "dip90": 28997.0,
     "dip180": 29759.04,
     "dip180_ay": "Kas 2026",
@@ -694,16 +692,16 @@
   "sp-dyson-v12-slim-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 26548.05,
-   "son_fiyat": 27800.0,
+   "son_fiyat": 27440.0,
    "son": {
-    "fiyat": 27800.0,
-    "satici": "n11/mediamarkt",
-    "link": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=mediamarkt&renk=gri-sari",
-    "guvenli": 27800.0
+    "fiyat": 27440.0,
+    "satici": "Pazarama/MEDIAMARKT",
+    "link": "https://www.pazarama.com/dyson-v12-detect-slim-absolute-sarjli-dikey-supurge-sari-nikel-5025155136294-p-5025155136294?magaza=mediamarkt",
+    "guvenli": 27440.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 27779.0,
+    "normal": 27594.0,
     "dip90": 26548.05,
     "dip180": 26644.5,
     "dip180_ay": "Kas 2026",
@@ -751,12 +749,12 @@
   "ut-philips-dst7510": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 3949.0,
-   "son_fiyat": 4311.02,
+   "son_fiyat": 4599.0,
    "son": {
-    "fiyat": 4311.02,
-    "satici": "Amazon Türkiye",
+    "fiyat": 4599.0,
+    "satici": "Amazon Türkiye/KRAFT DTM",
     "link": "https://www.amazon.com.tr/dp/B0BRNFKD8P?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-    "guvenli": 4311.02
+    "guvenli": 4599.0
    },
    "karar": "normal",
    "ist": {
@@ -770,16 +768,16 @@
   "ut-philips-dst8050": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 5834.0,
-   "son_fiyat": 7599.99,
+   "son_fiyat": 7599.0,
    "son": {
-    "fiyat": 7599.99,
-    "satici": "Akayev",
-    "link": "https://akayev.com.tr/philips-azur-8000-serisi-dst8050-20-3000-w-buharli-utu?vid=28a3ead6-264c-47db-b77a-70d6506e41a1",
-    "guvenli": 7599.99
+    "fiyat": 7599.0,
+    "satici": "n11/heryeralisveris",
+    "link": "https://www.n11.com/urun/philips-azur-8000-serisi-dst805020-3000-w-buharli-utu-27534838?magaza=heryeralisveris&renk=lacivert",
+    "guvenli": 7599.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 5820.895,
+    "normal": 5823.395,
     "dip90": 5294.05,
     "dip180": 5249.0,
     "dip180_ay": "Haz 2026",
@@ -809,7 +807,7 @@
    },
    "karar": "normal",
    "ist": {
-    "normal": 10853.994999999999,
+    "normal": 10928.994999999999,
     "dip90": 9799.0,
     "dip180": 8672.02,
     "dip180_ay": "Haz 2026",
@@ -819,12 +817,12 @@
   "ut-tefal-gv9230": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 13299.05,
-   "son_fiyat": 14253.28,
+   "son_fiyat": 15149.0,
    "son": {
-    "fiyat": 14253.28,
-    "satici": "Amazon Türkiye/Tefal - Rowenta - WMF Tür",
-    "link": "https://www.amazon.com.tr/dp/B08PKQ3H2T?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-    "guvenli": 14253.28
+    "fiyat": 15149.0,
+    "satici": "n11/esyamarketi",
+    "link": "https://www.n11.com/urun/tefal-gv9230-pro-express-2600-w-buharli-kazanli-utu-1552332?magaza=esyamarketi&renk=bordo-siyah",
+    "guvenli": 15149.0
    },
    "karar": "normal",
    "ist": {
@@ -836,6 +834,6 @@
    }
   }
  },
- "son_ozet": "2026-12-02",
+ "son_ozet": "2026-12-03",
  "ozet_surumu": 2
 }
