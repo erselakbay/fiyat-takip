@@ -23,12 +23,12 @@
   "tv-55p8k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 36479.05,
-   "son_fiyat": 49999.0,
+   "son_fiyat": 53138.25,
    "son": {
-    "fiyat": 49999.0,
-    "satici": "idefix/BEUtech",
-    "link": "https://www.idefix.com/tcl-55p8k-55-qled-tv-p-14318914?vendorId=8372",
-    "guvenli": 49999.0
+    "fiyat": 53138.25,
+    "satici": "Hepsiburada/QUBIT",
+    "link": "https://www.hepsiburada.com/tcl-55p8k-55-139-ekran-uydu-alicili-4k-ultra-hd-qled-google-tv-p-HBCV00009P3V3V?magaza=QUBIT",
+    "guvenli": 53138.25
    },
    "karar": "normal",
    "ist": {
@@ -37,18 +37,17 @@
     "dip180": 33999.0,
     "dip180_ay": "Tem 2026",
     "gun": 180
-   },
-   "son_bildirim": 49999.0
+   }
   },
   "tv-55t8d": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 35899.2,
-   "son_fiyat": 59999.0,
+   "son_fiyat": 53999.0,
    "son": {
-    "fiyat": 59999.0,
+    "fiyat": 53999.0,
     "satici": "MediaMarkt",
     "link": "https://www.mediamarkt.com.tr/tr/product/_tcl-tcl-55t8d-55-inc-139-ekran-dimming-g-gtv-qd-miniled-tv-1255445.html",
-    "guvenli": 59999.0
+    "guvenli": 53999.0
    },
    "karar": "normal",
    "ist": {
@@ -57,7 +56,8 @@
     "dip180": 35999.0,
     "dip180_ay": "Tem 2026",
     "gun": 180
-   }
+   },
+   "son_bildirim": 53999.0
   },
   "tv-55qn70f": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
@@ -74,19 +74,19 @@
     "normal": 49390.24,
     "dip90": 44927.14,
     "dip180": 45307.83,
-    "dip180_ay": "Ağu 2026",
+    "dip180_ay": "Eyl 2026",
     "gun": 180
    }
   },
   "tv-55c6k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 49979.02,
-   "son_fiyat": 55123.98,
+   "son_fiyat": 52650.0,
    "son": {
-    "fiyat": 55123.98,
-    "satici": "idefix/Tek In Tech",
-    "link": "https://www.idefix.com/tcl-55c6k-4k-uhd-qd-miniled-55-144hz-google-tv-p-12342665?vendorId=20644",
-    "guvenli": 55123.98
+    "fiyat": 52650.0,
+    "satici": "n11/mediamarkt",
+    "link": "https://www.n11.com/urun/tcl-55c6k-4k-uhd-qd-miniled-55-144hz-google-tv-91634080?magaza=mediamarkt",
+    "guvenli": 52650.0
    },
    "karar": "normal",
    "ist": {
@@ -119,12 +119,12 @@
   "tv-65t8d": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 50999.0,
-   "son_fiyat": 69999.0,
+   "son_fiyat": 69749.0,
    "son": {
-    "fiyat": 69999.0,
-    "satici": "Amazon Türkiye/Gamers_Arena",
-    "link": "https://www.amazon.com.tr/dp/B0H1NV79T2?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
-    "guvenli": 69999.0
+    "fiyat": 69749.0,
+    "satici": "MediaMarkt",
+    "link": "https://www.mediamarkt.com.tr/tr/product/_tcl-65t8d-65-inc-165-ekran-dimming-gtv-qd-miniled-tv-1255447.html",
+    "guvenli": 69749.0
    },
    "karar": "normal",
    "ist": {
@@ -150,19 +150,19 @@
     "normal": 49999.0,
     "dip90": 44771.73,
     "dip180": 41999.0,
-    "dip180_ay": "Ağu 2026",
+    "dip180_ay": "Eyl 2026",
     "gun": 179
    }
   },
   "tv-65p8k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 44999.0,
-   "son_fiyat": 58800.0,
+   "son_fiyat": 59682.0,
    "son": {
-    "fiyat": 58800.0,
+    "fiyat": 59682.0,
     "satici": "Pttavm/Truva ev aletleri",
     "link": "https://www.pttavm.com/tcl65p8k-p-2000251477",
-    "guvenli": 58800.0
+    "guvenli": 59682.0
    },
    "karar": "normal",
    "ist": {
@@ -196,12 +196,12 @@
   "tv-65c6k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 59959.58,
-   "son_fiyat": 62667.0,
+   "son_fiyat": 60899.13,
    "son": {
-    "fiyat": 62667.0,
-    "satici": "n11/teknolojiankara",
-    "link": "https://www.n11.com/urun/tcl-65c6k-4k-uhd-qd-miniled-65-144hz-google-tv-91634106?magaza=teknolojiankara",
-    "guvenli": 62667.0
+    "fiyat": 60899.13,
+    "satici": "Amazon Türkiye/teknolojiankara",
+    "link": "https://www.amazon.com.tr/dp/B07B8QGYF2?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+    "guvenli": 60899.13
    },
    "karar": "normal",
    "ist": {
@@ -235,12 +235,12 @@
   "tv-65c7l": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 82255.03,
-   "son_fiyat": 106166.65,
+   "son_fiyat": 104395.5,
    "son": {
-    "fiyat": 106166.65,
-    "satici": "idefix/Teknosepeti",
-    "link": "https://www.idefix.com/tcl-65c7l-4k-ultra-hd-65-165-ekran-uydu-alicili-google-smart-sqd-mini-led-tv-p-28947547?vendorId=1476",
-    "guvenli": 106166.65
+    "fiyat": 104395.5,
+    "satici": "Hepsiburada/QUBIT",
+    "link": "https://www.hepsiburada.com/tcl-65c7l-65-165-ekran-uydu-alicili-4k-ultra-hd-smart-sqd-miniled-tv-p-HBCV0000ET0FL6?magaza=QUBIT",
+    "guvenli": 104395.5
    },
    "karar": "normal",
    "ist": {
@@ -343,7 +343,7 @@
     "normal": 24295.0,
     "dip90": 23299.0,
     "dip180": 22199.0,
-    "dip180_ay": "Haz 2026",
+    "dip180_ay": "Tem 2026",
     "gun": 180
    }
   },
@@ -464,12 +464,12 @@
   "cm-beko-cm10121": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 27399.0,
-   "son_fiyat": 29949.0,
+   "son_fiyat": 29734.05,
    "son": {
-    "fiyat": 29949.0,
-    "satici": "n11/kaanlarbeyazesya",
-    "link": "https://www.n11.com/urun/beko-cm-10121-10-kg-1200-devir-camasir-makinesi-beyaz-127479346?magaza=kaanlarbeyazesya",
-    "guvenli": 29949.0
+    "fiyat": 29734.05,
+    "satici": "Hepsiburada/Onlineportakal",
+    "link": "https://www.hepsiburada.com/beko-cm-10121-1200-d-dk-yikama-kapasitesi-hizli-yikama-ozelligi-ile-enerji-tasarruflu-10-kg-camasir-makinesi-p-HBCV0000EU1MC3?magaza=Onlineportakal",
+    "guvenli": 29734.05
    },
    "karar": "normal",
    "ist": {
@@ -636,12 +636,12 @@
   "bm-profilo-bms521v1": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 25629.45,
-   "son_fiyat": 26307.19,
+   "son_fiyat": 26481.0,
    "son": {
-    "fiyat": 26307.19,
-    "satici": "idefix/Mk Konuk Ticaret",
-    "link": "https://www.idefix.com/profilo-bms521v1-6-programli-bulasik-makinesi-p-5986060?vendorId=23747",
-    "guvenli": 26307.19
+    "fiyat": 26481.0,
+    "satici": "n11/sefaconcept",
+    "link": "https://www.n11.com/urun/profilo-bms521v1-5-programli-14-kisilik-bulasik-makinesi-37622188?magaza=sefaconcept",
+    "guvenli": 26481.0
    },
    "karar": "normal",
    "ist": {
@@ -674,12 +674,12 @@
   "sp-dyson-v15-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 30069.03,
-   "son_fiyat": 32999.0,
+   "son_fiyat": 32950.0,
    "son": {
-    "fiyat": 32999.0,
-    "satici": "Trendyol/Dyson Türkiye",
-    "link": "https://www.trendyol.com/dyson/v15-detect-absolute-kablosuz-supurge-detayli-temizlik-seti-p-1217037689?merchantId=117947",
-    "guvenli": 32999.0
+    "fiyat": 32950.0,
+    "satici": "Trendyol/VEGAS TEKNOLOJİ",
+    "link": "https://www.trendyol.com/dyson/v15-detect-absolute-kablosuz-supurge-detayli-temizlik-seti-p-1217037689?merchantId=874665",
+    "guvenli": 32950.0
    },
    "karar": "normal",
    "ist": {
@@ -769,19 +769,19 @@
   "ut-philips-dst8050": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 5834.0,
-   "son_fiyat": 7549.0,
+   "son_fiyat": 7599.99,
    "son": {
-    "fiyat": 7549.0,
-    "satici": "idefix/Soytürk Avm",
-    "link": "https://www.idefix.com/philips-azur-8000-serisi-dst805020-3000-w-buharli-utu-p-2648461?vendorId=15499",
-    "guvenli": 7549.0
+    "fiyat": 7599.99,
+    "satici": "Akayev",
+    "link": "https://akayev.com.tr/philips-azur-8000-serisi-dst8050-20-3000-w-buharli-utu?vid=28a3ead6-264c-47db-b77a-70d6506e41a1",
+    "guvenli": 7599.99
    },
    "karar": "normal",
    "ist": {
     "normal": 5834.0,
     "dip90": 5294.05,
     "dip180": 5249.0,
-    "dip180_ay": "Haz 2026",
+    "dip180_ay": "Tem 2026",
     "gun": 180
    }
   },
@@ -818,12 +818,12 @@
   "ut-tefal-gv9230": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 13299.05,
-   "son_fiyat": 15299.0,
+   "son_fiyat": 14160.0,
    "son": {
-    "fiyat": 15299.0,
-    "satici": "makroreyon.com",
-    "link": "https://www.makroreyon.com/urun/tefal-gv9230-pro-express-protect-7-5-bar-2600w-buhar-kazanli-utu-1830007725-4119",
-    "guvenli": 15299.0
+    "fiyat": 14160.0,
+    "satici": "Hepsiburada/FF Grup",
+    "link": "https://www.hepsiburada.com/tefal-pro-express-protect-gv9230-buhar-kazanli-utu-p-HBV00000Y1MSI?magaza=FF%20Grup",
+    "guvenli": 14160.0
    },
    "karar": "normal",
    "ist": {
@@ -832,7 +832,8 @@
     "dip180": 9675.0,
     "dip180_ay": "Haz 2026",
     "gun": 180
-   }
+   },
+   "son_bildirim": 14160.0
   }
  },
  "son_ozet": "2026-12-07",
