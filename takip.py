@@ -6,7 +6,7 @@ Her ürün Akakçe'nin son 6 aylık fiyat geçmişine göre değerlendirilir:
 - 🟡 Bekle: normalden en az %3 ucuz ama dipte değil
 - ⚪ Normal: geri kalanlar
 
-Anlık bildirim: ürün 🟢'ye geçince, hedefin altına inince veya %7+ ani düşüşte.
+Anlık bildirim: ürün 🟢'ye geçince veya %7+ ani düşüşle normalin en az %5 altına inince.
 Her sabah 09:00'dan sonraki ilk çalışmada günlük özet gönderilir.
 """
 import bisect
@@ -22,6 +22,7 @@ import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+from magazalar import MAGAZALAR
 from ortak import gecmisi_oku, sayfa_getir, teklifleri_oku
 
 KLASOR = Path(__file__).parent
@@ -145,7 +146,9 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
     sebepler = []
     if kod == "al" and d.get("karar") not in (None, "al"):
         sebepler.append("🟢 <b>Alınabilir seviyeye indi</b>")
-    if "son_fiyat" in d and fiyat <= d["son_fiyat"] * ANI_DUSUS_ESIGI:
+    # Ani düşüş sadece gerçek bir indirime iniyorsa önemli; zamdan geri dönüş veya hâlâ pahalı fiyat değil.
+    if ("son_fiyat" in d and fiyat <= d["son_fiyat"] * ANI_DUSUS_ESIGI
+            and ist["gun"] >= 30 and fiyat <= ist["normal"] * 0.95):
         sebepler.append(f"⚡ <b>Ani düşüş:</b> {tl(d['son_fiyat'])} → {tl(fiyat)}")
 
     # Aynı fiyat için tekrar tekrar bildirim gönderme; fiyat %3 yükselirse sıfırla.
@@ -166,6 +169,18 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
         d["son_bildirim"] = fiyat
         return "\n".join(sebepler) + "\n\n" + kart(u, d)
     return None
+
+
+def dogrudan_teklifler(u, akakce_fiyati):
+    """Mağaza sitelerinden (Vatan, MediaMarkt) fiyat. Akakçe'nin %70'inin altı aksesuar/yanlış eşleşme sayılır."""
+    sonuc = []
+    for magaza in MAGAZALAR:
+        try:
+            sonuc += [t for t in magaza(u) if t["fiyat"] >= akakce_fiyati * 0.7]
+        except Exception as e:
+            print(f"  {u['id']} {magaza.__name__}: {e}", file=sys.stderr)
+        time.sleep(0.5 + random.random())
+    return sonuc
 
 
 def gunluk_ozet(urunler, durum, bugun):
@@ -233,6 +248,8 @@ def main():
             if not teklifler:
                 hatalar.append(f"{u['id']}: teklif bulunamadı")
                 continue
+            teklifler += dogrudan_teklifler(u, teklifler[0]["fiyat"])
+            teklifler.sort(key=lambda t: t["fiyat"])
             d = durum["urunler"].setdefault(u["id"], {})
             mesaj = kontrol_et(u, teklifler, gecmis, d, simdi)
             yazici.writerow([simdi.isoformat(), u["id"], teklifler[0]["fiyat"], teklifler[0]["satici"],
