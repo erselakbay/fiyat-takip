@@ -192,9 +192,20 @@ def dogrudan_teklifler(u, akakce_fiyati):
 
 
 def kara_liste():
-    """KARA_LISTE (GitHub secret): her satırda bir satıcı adı, Akakçe'de göründüğü gibi (ör. n11/magazaadi).
+    """KARA_LISTE (GitHub secret): her satırda bir satıcı. "n11/magaza" yalnızca o pazaryerindeki mağazayı,
+    "magaza" ise mağazayı her pazaryerinde (Hepsiburada/magaza, Trendyol/magaza...) engeller.
     Büyük/küçük harf fark etmez. Depo açık olduğu için liste depoda değil, gizli ayarda durur."""
-    return {s.strip().casefold() for s in os.environ.get("KARA_LISTE", "").splitlines() if s.strip()}
+    return {sadelestir(s) for s in os.environ.get("KARA_LISTE", "").splitlines() if s.strip()}
+
+
+def sadelestir(ad):
+    """Türkçe I/İ/ı farkı eşleşmeyi bozmasın: GÜLŞEHİRAVM = gülşehiravm, MEDIAMARKT = mediamarkt."""
+    return ad.strip().replace("İ", "i").replace("I", "i").replace("ı", "i").lower()
+
+
+def yasakli_mi(satici, yasakli):
+    satici = sadelestir(satici)
+    return satici in yasakli or satici.rsplit("/", 1)[-1] in yasakli
 
 
 def gunluk_ozet(urunler, durum, bugun):
@@ -263,7 +274,7 @@ def main():
             if not teklifler:
                 hatalar.append(f"{u['id']}: teklif bulunamadı")
                 continue
-            teklifler = [t for t in teklifler if t["satici"].casefold() not in yasakli]
+            teklifler = [t for t in teklifler if not yasakli_mi(t["satici"], yasakli)]
             if not teklifler:
                 hatalar.append(f"{u['id']}: sadece kara listedeki satıcılar var")
                 continue
