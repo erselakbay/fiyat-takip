@@ -671,12 +671,12 @@
   "sp-dyson-v15-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 30069.03,
-   "son_fiyat": 30499.95,
+   "son_fiyat": 30999.0,
    "son": {
-    "fiyat": 30499.95,
-    "satici": "Migros Sanal Market Ekstra",
-    "link": "https://www.migros.com.tr/dyson-v15-detect-absolute-kablosuz-supurge-p-2545022",
-    "guvenli": 30499.95
+    "fiyat": 30999.0,
+    "satici": "Trendyol/Dyson Türkiye",
+    "link": "https://www.trendyol.com/dyson/v15-detect-absolute-kablosuz-supurge-p-1163415844?merchantId=117947",
+    "guvenli": 30999.0
    },
    "karar": "bekle",
    "ist": {
@@ -690,16 +690,16 @@
   "sp-dyson-v12-slim-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 24999.0,
-   "son_fiyat": 27439.0,
+   "son_fiyat": 27173.54,
    "son": {
-    "fiyat": 27439.0,
-    "satici": "n11/teknosa",
-    "link": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=teknosa&renk=gri-sari",
-    "guvenli": 27439.0
+    "fiyat": 27173.54,
+    "satici": "Trendyol/Zitek Bilişim",
+    "link": "https://www.trendyol.com/dyson/v12-detect-slim-absolute-kablosuz-supurge-sari-nikel-p-1172650726?merchantId=820455",
+    "guvenli": 27173.54
    },
    "karar": "normal",
    "ist": {
-    "normal": 27345.010000000002,
+    "normal": 27341.02,
     "dip90": 24999.0,
     "dip180": 26548.05,
     "dip180_ay": "Kas 2026",
@@ -815,12 +815,12 @@
   "ut-tefal-gv9230": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 13299.05,
-   "son_fiyat": 14289.3,
+   "son_fiyat": 14752.83,
    "son": {
-    "fiyat": 14289.3,
-    "satici": "Hepsiburada/gureller",
-    "link": "https://www.hepsiburada.com/tefal-pro-express-protect-gv9230-buhar-kazanli-utu-p-HBV00000Y1MSI?magaza=gureller",
-    "guvenli": 14289.3
+    "fiyat": 14752.83,
+    "satici": "Hepsiburada/FF Grup",
+    "link": "https://www.hepsiburada.com/tefal-pro-express-protect-gv9230-buhar-kazanli-utu-p-HBV00000Y1MSI?magaza=FF%20Grup",
+    "guvenli": 14752.83
    },
    "karar": "normal",
    "ist": {
