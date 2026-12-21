@@ -116,6 +116,9 @@ def fark_yazisi(fiyat, normal):
     return f"normal fiyatında ({tl(normal)})"
 
 
+KARAR_RENK = {"al": ("🟢", "alınabilir"), "bekle": ("🟡", "indirimde ama bekle"), "normal": ("⚪", "normal fiyat")}
+
+
 def kart(u, d):
     """Bir ürün için okunaklı, çok satırlı açıklama."""
     s, ist = d["son"], d["ist"]
@@ -149,7 +152,8 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
     # Ani düşüş sadece gerçek bir indirime iniyorsa önemli; zamdan geri dönüş veya hâlâ pahalı fiyat değil.
     if ("son_fiyat" in d and fiyat <= d["son_fiyat"] * ANI_DUSUS_ESIGI
             and ist["gun"] >= 30 and fiyat <= ist["normal"] * 0.95):
-        sebepler.append(f"⚡ <b>Ani düşüş:</b> {tl(d['son_fiyat'])} → {tl(fiyat)}")
+        renk, durum = KARAR_RENK[kod]
+        sebepler.append(f"{renk} ⚡ <b>Ani düşüş</b> ({durum}): {tl(d['son_fiyat'])} → {tl(fiyat)}")
 
     # Aynı fiyat için tekrar tekrar bildirim gönderme; fiyat %3 yükselirse sıfırla.
     son_bildirim = d.get("son_bildirim")
