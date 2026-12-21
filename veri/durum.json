@@ -81,12 +81,12 @@
   "tv-55c6k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 47307.96,
-   "son_fiyat": 53447.0,
+   "son_fiyat": 53994.8,
    "son": {
-    "fiyat": 53447.0,
-    "satici": "Hepsiburada/teknosepetii",
-    "link": "https://www.hepsiburada.com/tcl-55c6k-55-139-ekran-uydu-alicili-4k-ultra-hd-miniled-google-tv-p-HBCV00009H5398?magaza=teknosepetii",
-    "guvenli": 53447.0
+    "fiyat": 53994.8,
+    "satici": "n11/evimmm",
+    "link": "https://www.n11.com/urun/tcl-55c6k-4k-uhd-qd-miniled-55-144hz-google-tv-91634080?magaza=evimmm",
+    "guvenli": 53994.8
    },
    "karar": "normal",
    "ist": {
@@ -671,12 +671,12 @@
   "sp-dyson-v15-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 30069.03,
-   "son_fiyat": 30499.95,
+   "son_fiyat": 30999.0,
    "son": {
-    "fiyat": 30499.95,
-    "satici": "Migros Sanal Market Ekstra",
-    "link": "https://www.migros.com.tr/dyson-v15-detect-absolute-kablosuz-supurge-p-2545022",
-    "guvenli": 30499.95
+    "fiyat": 30999.0,
+    "satici": "Trendyol/Dyson Türkiye",
+    "link": "https://www.trendyol.com/dyson/v15-detect-absolute-kablosuz-supurge-p-1163415844?merchantId=117947",
+    "guvenli": 30999.0
    },
    "karar": "bekle",
    "ist": {
@@ -690,16 +690,16 @@
   "sp-dyson-v12-slim-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 24999.0,
-   "son_fiyat": 27439.0,
+   "son_fiyat": 27173.54,
    "son": {
-    "fiyat": 27439.0,
-    "satici": "n11/teknosa",
-    "link": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=teknosa&renk=gri-sari",
-    "guvenli": 27439.0
+    "fiyat": 27173.54,
+    "satici": "Trendyol/Zitek Bilişim",
+    "link": "https://www.trendyol.com/dyson/v12-detect-slim-absolute-kablosuz-supurge-sari-nikel-p-1172650726?merchantId=820455",
+    "guvenli": 27173.54
    },
    "karar": "normal",
    "ist": {
-    "normal": 27345.010000000002,
+    "normal": 27341.02,
     "dip90": 24999.0,
     "dip180": 26548.05,
     "dip180_ay": "Kas 2026",
@@ -815,16 +815,16 @@
   "ut-tefal-gv9230": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 13299.05,
-   "son_fiyat": 13479.3,
+   "son_fiyat": 14289.3,
    "son": {
-    "fiyat": 13479.3,
+    "fiyat": 14289.3,
     "satici": "Hepsiburada/gureller",
     "link": "https://www.hepsiburada.com/tefal-pro-express-protect-gv9230-buhar-kazanli-utu-p-HBV00000Y1MSI?magaza=gureller",
-    "guvenli": 13479.3
+    "guvenli": 14289.3
    },
    "karar": "normal",
    "ist": {
-    "normal": 13644.0,
+    "normal": 13673.055,
     "dip90": 12933.0,
     "dip180": 9730.37,
     "dip180_ay": "Tem 2026",
