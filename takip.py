@@ -72,6 +72,35 @@ def telegram(mesaj):
         urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", veri, timeout=30)
 
 
+def telegram_api(metod, **params):
+    token = os.environ["TELEGRAM_TOKEN"]
+    veri = urllib.parse.urlencode(params).encode()
+    with urllib.request.urlopen(f"https://api.telegram.org/bot{token}/{metod}", veri, timeout=30) as y:
+        return json.loads(y.read().decode("utf-8"))["result"]
+
+
+def durum_mesaji(metin, kayit, anahtar="durum_mesaj_id"):
+    """Sohbette tek bir 'çalışıyorum' mesajını sessizce günceller; yoksa yeni gönderip sabitler.
+    Mesajın numarası kayit[anahtar]'da saklanır."""
+    chat = os.environ.get("TELEGRAM_CHAT_ID")
+    if not os.environ.get("TELEGRAM_TOKEN") or not chat:
+        print("[durum mesajı]\n" + metin)
+        return
+    ortak = {"chat_id": chat, "text": metin, "parse_mode": "HTML", "disable_web_page_preview": "true"}
+    if kayit.get(anahtar):
+        try:
+            telegram_api("editMessageText", message_id=kayit[anahtar], **ortak)
+            return
+        except Exception as e:
+            print(f"durum mesajı güncellenemedi, yenisi gönderilecek: {e}", file=sys.stderr)
+    try:
+        sonuc = telegram_api("sendMessage", disable_notification="true", **ortak)
+        kayit[anahtar] = sonuc["message_id"]
+        telegram_api("pinChatMessage", chat_id=chat, message_id=sonuc["message_id"], disable_notification="true")
+    except Exception as e:
+        print(f"durum mesajı gönderilemedi/sabitlenemedi: {e}", file=sys.stderr)
+
+
 def istatistik(gecmis, fiyat, bugun):
     """Akakçe geçmişinden (değişim noktaları) son 180 günün günlük fiyat serisini kurup özetler."""
     noktalar = [(t, p) for t, p in gecmis if t < bugun] + [(bugun, fiyat)]
@@ -265,6 +294,7 @@ def main():
 
     yeni_dosya = not FIYATLAR.exists()
     hatalar = []
+    giden = 0
     yasakli = kara_liste()
     with FIYATLAR.open("a", newline="", encoding="utf-8") as f:
         yazici = csv.writer(f)
@@ -294,6 +324,7 @@ def main():
             print(f"{u['id']}: {tl(teklifler[0]['fiyat'])} ({teklifler[0]['satici']}) [{d['karar']}]")
             if mesaj:
                 telegram(mesaj)
+                giden += 1
             time.sleep(1 + random.random())
 
     bugun = simdi.date()
@@ -309,6 +340,23 @@ def main():
         if len(hatalar) > len(urunler) / 2 and durum.get("son_hata_bildirimi") != bugun.isoformat():
             telegram(f"⚠️ Fiyat takibi: {len(hatalar)}/{len(urunler)} ürün okunamadı. Site engellemiş olabilir.")
             durum["son_hata_bildirimi"] = bugun.isoformat()
+
+    sayac = {"al": 0, "bekle": 0}
+    for u in urunler:
+        k = durum["urunler"].get(u["id"], {}).get("karar")
+        if k in sayac:
+            sayac[k] += 1
+    okunan = len(urunler) - len(hatalar)
+    durum["son_tur"] = simdi.isoformat()
+    durum_mesaji(
+        f"🤖 <b>Akakçe botu çalışıyor</b> {'✅' if not hatalar else '⚠️'}\n"
+        f"Son tur: <b>{simdi:%d.%m %H:%M}</b>\n"
+        f"{okunan}/{len(urunler)} ürün kontrol edildi"
+        + (f" ({len(hatalar)} okunamadı)" if hatalar else "") + "\n"
+        f"Bu turda giden bildirim: {giden}\n"
+        f"Şu an 🟢 {sayac['al']} · 🟡 {sayac['bekle']} ürün\n"
+        f"<i>20 dakikada bir güncellenir. Saat 1 saatten eskiyse bot durmuş olabilir.</i>",
+        durum)
 
     DURUM.write_text(json.dumps(durum, ensure_ascii=False, indent=1), encoding="utf-8")
 

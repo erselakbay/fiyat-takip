@@ -58,7 +58,8 @@ def calistir():
     from magazalar import MAGAZALAR  # noqa: E402
 
     urunler = ham_json("urunler.json")
-    bot = ham_json("veri/durum.json")["urunler"]
+    bot_durum = ham_json("veri/durum.json")
+    bot = bot_durum["urunler"]
     durum_yolu = YEREL / "durum.json"
     durum = json.loads(durum_yolu.read_text(encoding="utf-8")) if durum_yolu.exists() else {}
     kapali, bakilan, giden = set(), 0, 0
@@ -107,6 +108,31 @@ def calistir():
                                          t, d, sebepler, takip))
                 k["son_bildirim"] = p
                 giden += 1
+
+    # Bekçi: GitHub'daki bot 70 dakikadır tur atmadıysa sesli uyar (durunca bir kez, düzelince bir kez)
+    bot_son = bot_durum.get("son_tur")
+    bot_yazi = "bilinmiyor"
+    if bot_son:
+        bot_zaman = datetime.fromisoformat(bot_son).replace(tzinfo=None)
+        dakika = (datetime.now() - bot_zaman).total_seconds() / 60
+        bot_yazi = f"{bot_zaman:%H:%M}" + (" ⚠️" if dakika > 70 else "")
+        if dakika > 70 and not durum.get("_bot_uyarildi"):
+            takip.telegram(f"⚠️ <b>Akakçe botu {int(dakika)} dakikadır çalışmadı</b>\n"
+                           f"Son tur: {bot_zaman:%d.%m %H:%M}. GitHub Actions ya da Firebase tetikleyicisine bakmak lazım.")
+            durum["_bot_uyarildi"] = True
+        elif dakika <= 70 and durum.pop("_bot_uyarildi", None):
+            takip.telegram(f"✅ Akakçe botu yeniden çalışıyor (son tur {bot_zaman:%H:%M}).")
+
+    simdi = datetime.now()
+    takip.durum_mesaji(
+        f"💻 <b>Bilgisayar kontrolü çalışıyor</b> {'✅' if not kapali else '⚠️'}\n"
+        f"Son tur: <b>{simdi:%d.%m %H:%M}</b>\n"
+        f"Vatan, MediaMarkt, Amazon: {bakilan} bakış\n"
+        f"Engelleyen site: {', '.join(sorted(kapali)) or 'yok'}\n"
+        f"Bu turda giden bildirim: {giden}\n"
+        f"Akakçe botunun son turu: {bot_yazi}\n"
+        f"<i>15 dakikada bir güncellenir; bilgisayar kapalıyken durur.</i>",
+        durum, "_durum_mesaj_id")
 
     durum_yolu.write_text(json.dumps(durum, ensure_ascii=False, indent=1), encoding="utf-8")
     gunluge(f"tamam: {bakilan} bakış, {giden} bildirim, kapanan: {', '.join(sorted(kapali)) or '-'}")
