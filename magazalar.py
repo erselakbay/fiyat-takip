@@ -71,4 +71,23 @@ def mediamarkt(u):
     return sonuc
 
 
-MAGAZALAR = [vatan, mediamarkt]
+def amazon(u):
+    url = "https://www.amazon.com.tr/s?k=" + urllib.parse.quote_plus(sorgu(u))
+    sayfa = sayfa_getir(url)
+    sonuc = []
+    for parca in sayfa.split('data-component-type="s-search-result"')[1:]:
+        ad = re.search(r'<h2[^>]*aria-label="([^"]+)"', parca) or re.search(r"<h2.*?<span[^>]*>(.*?)</span>", parca, re.S)
+        fiyat = re.search(r'a-price-whole">([\d.]+)', parca)
+        link = re.search(r'href="(/[^"]*?/dp/(\w+))', parca)
+        if not (ad and fiyat and link):
+            continue
+        ad = htmlmod.unescape(ad.group(1))
+        if "yenile" in (ad + link.group(1)).lower() or "renewed" in ad.lower():
+            continue  # yenilenmiş ürün istemiyoruz
+        if eslesir(u, ad):
+            sonuc.append({"fiyat": float(fiyat.group(1).replace(".", "")), "satici": "Amazon (site)",
+                          "link": "https://www.amazon.com.tr/dp/" + link.group(2)})
+    return sonuc
+
+
+MAGAZALAR = [vatan, mediamarkt, amazon]
