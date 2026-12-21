@@ -690,16 +690,16 @@
   "sp-dyson-v12-slim-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 24999.0,
-   "son_fiyat": 27173.54,
+   "son_fiyat": 27439.0,
    "son": {
-    "fiyat": 27173.54,
-    "satici": "Trendyol/Zitek Bilişim",
-    "link": "https://www.trendyol.com/dyson/v12-detect-slim-absolute-kablosuz-supurge-sari-nikel-p-1172650726?merchantId=820455",
-    "guvenli": 27173.54
+    "fiyat": 27439.0,
+    "satici": "n11/teknosa",
+    "link": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=teknosa&renk=gri-sari",
+    "guvenli": 27439.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 27341.02,
+    "normal": 27345.010000000002,
     "dip90": 24999.0,
     "dip180": 26548.05,
     "dip180_ay": "Kas 2026",
