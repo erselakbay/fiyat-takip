@@ -830,6 +830,652 @@
     "dip180_ay": "Tem 2026",
     "gun": 180
    }
+  },
+  "tv-55qn80h": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 61649.0,
+   "son_fiyat": 61649.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 61649.0,
+    "dip90": 56524.19,
+    "dip180": 57599.1,
+    "dip180_ay": "Eki 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 61649.0,
+    "satici": "MediaMarkt",
+    "link": "https://www.mediamarkt.com.tr/tr/product/_samsung-s85h-65-inc-165-ekran-uydu-alicili-smart-4k-vision-ai-oled-tv-2026-1254832.html",
+    "guvenli": 61649.0
+   }
+  },
+  "tv-55qn70h": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 50469.46,
+   "son_fiyat": 50469.46,
+   "karar": "normal",
+   "ist": {
+    "normal": 44999.0,
+    "dip90": 44999.0,
+    "dip180": 44999.0,
+    "dip180_ay": "Eyl 2026",
+    "gun": 110
+   },
+   "son": {
+    "fiyat": 50469.46,
+    "satici": "Hepsiburada/tarikgsm",
+    "link": "https://www.hepsiburada.com/samsung-55qn70h-55-140-ekran-uydu-alicili-4k-ultra-hd-smart-neo-qled-tv-p-HBCV0000U3RH3M?magaza=tarikgsm",
+    "guvenli": 50469.46
+   }
+  },
+  "tv-55m80h": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 50399.0,
+   "son_fiyat": 50399.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 46354.0,
+    "dip90": 42565.47,
+    "dip180": 42565.47,
+    "dip180_ay": "Eyl 2026",
+    "gun": 124
+   },
+   "son": {
+    "fiyat": 50399.0,
+    "satici": "MediaMarkt",
+    "link": "https://www.mediamarkt.com.tr/tr/product/_samsung-m70h-43-inc-108-ekran-uydu-alicili-smart-4k-mini-led-tv-2026-1254847.html",
+    "guvenli": 50399.0
+   }
+  },
+  "tv-55e8s": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 39285.0,
+   "son_fiyat": 39285.0,
+   "karar": "bekle",
+   "ist": {
+    "normal": 40587.5,
+    "dip90": 36000.92,
+    "dip180": 37421.11,
+    "dip180_ay": "Kas 2026",
+    "gun": 155
+   },
+   "son": {
+    "fiyat": 39285.0,
+    "satici": "n11/mediamarkt",
+    "link": "https://www.n11.com/urun/hisense-55e8s-55-139-ekran-uydu-alicili-smart-4k-uhd-vidaa-uled-mini-led-tv-139178230?magaza=mediamarkt",
+    "guvenli": 39285.0
+   }
+  },
+  "tv-55u7se": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 45999.08,
+   "son_fiyat": 45999.08,
+   "karar": "normal",
+   "ist": {
+    "normal": 45999.08,
+    "dip90": 38733.01,
+    "dip180": 38998.99,
+    "dip180_ay": "Kas 2026",
+    "gun": 170
+   },
+   "son": {
+    "fiyat": 45999.08,
+    "satici": "n11/proof",
+    "link": "https://www.n11.com/urun/hisense-55u7se-55-4k-uled-miniled-vidaa-smart-tv-151380902?magaza=proof",
+    "guvenli": 45999.08
+   }
+  },
+  "tv-55u75a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 35999.04,
+   "son_fiyat": 35999.04,
+   "karar": "normal",
+   "ist": {
+    "normal": 35999.04,
+    "dip90": 35999.04,
+    "dip180": 35999.04,
+    "dip180_ay": "Ara 2026",
+    "gun": 1
+   },
+   "son": {
+    "fiyat": 35999.04,
+    "satici": "Hepsiburada/Hepsiburada",
+    "link": "https://www.hepsiburada.com/iffalcon-55u75a-55-139-ekran-uydu-alicili-4k-ultra-hd-google-qled-tv-p-HBCV0000C4Q9BB?magaza=Hepsiburada",
+    "guvenli": 35999.04
+   }
+  },
+  "tv-55p8l": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 43224.0,
+   "son_fiyat": 43224.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 42885.365000000005,
+    "dip90": 35999.0,
+    "dip180": 36703.94,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 43224.0,
+    "satici": "n11/teknolojiankara",
+    "link": "https://www.n11.com/urun/tcl-55p8l-55-239-ekran-uydu-alicili-smart-4k-premium-google-qled-tv-129883370?magaza=teknolojiankara",
+    "guvenli": 43224.0
+   }
+  },
+  "tv-55q6c": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 49999.0,
+   "son_fiyat": 49999.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 47999.0,
+    "dip90": 40999.0,
+    "dip180": 41859.08,
+    "dip180_ay": "Ağu 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 49999.0,
+    "satici": "Amazon Türkiye",
+    "link": "https://www.amazon.com.tr/dp/B0FBVZ34SY?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+    "guvenli": 49999.0
+   }
+  },
+  "tv-55mg7c15": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 39490.3,
+   "son_fiyat": 39490.3,
+   "karar": "bekle",
+   "ist": {
+    "normal": 41110.0,
+    "dip90": 34999.0,
+    "dip180": 36850.3,
+    "dip180_ay": "Ağu 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 39490.3,
+    "satici": "Hepsiburada/MODERN GSM",
+    "link": "https://www.hepsiburada.com/thomson-55mg7c15-55-inc-139-cm-4k-ultra-hd-qd-miniled-google-tv-wifi-dolby-audio-subwoofer-dolby-atmos-dolby-vision-iq-hdmi-p-HBCV00009Z9AYD?magaza=MODERN%20GSM",
+    "guvenli": 39490.3
+   }
+  },
+  "tv-55m80-peaq": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 34095.5,
+   "son_fiyat": 34095.5,
+   "karar": "normal",
+   "ist": {
+    "normal": 34271.25,
+    "dip90": 34095.5,
+    "dip180": 34095.5,
+    "dip180_ay": "Ara 2026",
+    "gun": 28
+   },
+   "son": {
+    "fiyat": 34095.5,
+    "satici": "n11/mediamarkt",
+    "link": "https://www.n11.com/urun/peaq-55m80-google-4k-ultra-hd-55-miniled-tv-155128787?magaza=mediamarkt",
+    "guvenli": 34095.5
+   }
+  },
+  "tv-55gq870a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 39949.0,
+   "son_fiyat": 39949.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 39949.0,
+    "dip90": 31319.97,
+    "dip180": 31319.97,
+    "dip180_ay": "Kas 2026",
+    "gun": 47
+   },
+   "son": {
+    "fiyat": 39949.0,
+    "satici": "MediaMarkt",
+    "link": "https://www.mediamarkt.com.tr/tr/product/_grundig-gq870-55-inc-139-ekran-uydu-alicili-google-tv-smart-4k-ultra-hd-144-hz-qled-tv-1257188.html",
+    "guvenli": 39949.0
+   }
+  },
+  "tv-55go975a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 55200.0,
+   "son_fiyat": 55200.0,
+   "karar": "bekle",
+   "ist": {
+    "normal": 58538.53,
+    "dip90": 49751.3,
+    "dip180": 45347.5,
+    "dip180_ay": "Ağu 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 55200.0,
+    "satici": "n11/sekerogullari",
+    "link": "https://www.n11.com/urun/grundig-55-go-975a-55-ultra-hd-oled-tv-114444131?magaza=sekerogullari",
+    "guvenli": 55200.0
+   }
+  },
+  "tv-55a1255c": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 69237.5,
+   "son_fiyat": 69237.5,
+   "karar": "normal",
+   "ist": {
+    "normal": 61899.0,
+    "dip90": 58185.06,
+    "dip180": 54291.51,
+    "dip180_ay": "Eyl 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 69237.5,
+    "satici": "Hepsiburada/G-GÜRSES DAYANIKLI TÜKETİ",
+    "link": "https://www.hepsiburada.com/arcelik-imperium-12-ai-oled-a-1255-c-ai-55-4k-uhd-google-smart-televizyon-p-HBCV0000EB109T?magaza=G-G%C3%9CRSES%20DAYANIKLI%20T%C3%9CKET%C4%B0M",
+    "guvenli": 69237.5
+   }
+  },
+  "tv-65qn80h": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 69784.0,
+   "son_fiyat": 69784.0,
+   "karar": "al",
+   "ist": {
+    "normal": 76780.8,
+    "dip90": 69784.0,
+    "dip180": 71050.5,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 69784.0,
+    "satici": "Teknosa/teknosa",
+    "link": "https://www.teknosa.com/samsung-65qn80h-65-165-ekran-4k-uhd-neo-qled-tv-p-100000063195?shopId=teknosa",
+    "guvenli": 69784.0
+   }
+  },
+  "tv-65m80h": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 57319.68,
+   "son_fiyat": 57319.68,
+   "karar": "normal",
+   "ist": {
+    "normal": 57973.93,
+    "dip90": 49469.18,
+    "dip180": 49999.0,
+    "dip180_ay": "Eyl 2026",
+    "gun": 123
+   },
+   "son": {
+    "fiyat": 57319.68,
+    "satici": "n11/scenter",
+    "link": "https://www.n11.com/urun/samsung-65m80h-65-4k-uhd-miniled-tv-129970822?magaza=scenter",
+    "guvenli": 57319.68
+   }
+  },
+  "tv-65e8s": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 52380.0,
+   "son_fiyat": 52380.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 51338.055,
+    "dip90": 46530.0,
+    "dip180": 47222.11,
+    "dip180_ay": "Kas 2026",
+    "gun": 155
+   },
+   "son": {
+    "fiyat": 52380.0,
+    "satici": "n11/mediamarkt",
+    "link": "https://www.n11.com/urun/hisense-65e8s-65-164-ekran-uydu-alicili-smart-4k-uhd-vidaa-uled-mini-led-tv-139177937?magaza=mediamarkt",
+    "guvenli": 52380.0
+   }
+  },
+  "tv-65u7se": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 57599.04,
+   "son_fiyat": 57599.04,
+   "karar": "bekle",
+   "ist": {
+    "normal": 72709.0,
+    "dip90": 52199.1,
+    "dip180": 52999.0,
+    "dip180_ay": "Kas 2026",
+    "gun": 170
+   },
+   "son": {
+    "fiyat": 57599.04,
+    "satici": "Pttavm/Proof Teknoloji",
+    "link": "https://www.pttavm.com/hisense-65u7se-uled-4k-miniled-144hz-65-smart-tv-p-2005567628",
+    "guvenli": 57599.04
+   }
+  },
+  "tv-65u85a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 49999.0,
+   "son_fiyat": 49999.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 46999.0,
+    "dip90": 42999.0,
+    "dip180": 42999.0,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 49999.0,
+    "satici": "Hepsiburada/Hepsiburada",
+    "link": "https://www.hepsiburada.com/iffalcon-65u85a-65-165-ekran-uydu-alicili-4k-ultra-hd-google-qd-miniled-dimming-tv-p-HBCV0000E0QAKI?magaza=Hepsiburada",
+    "guvenli": 49999.0
+   }
+  },
+  "tv-65u75a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 43399.0,
+   "son_fiyat": 43399.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 40058.99,
+    "dip90": 34799.0,
+    "dip180": 34799.0,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 43399.0,
+    "satici": "Trendyol/Trendyol",
+    "link": "https://www.trendyol.com/iffalcon/65u75a-65-inc-akilli-tv-4k-qled-google-tv-144hz-yenileme-hizi-2026-model-p-1083670631?merchantId=968",
+    "guvenli": 43399.0
+   }
+  },
+  "tv-65p8l": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 66774.56,
+   "son_fiyat": 66774.56,
+   "karar": "normal",
+   "ist": {
+    "normal": 51999.2,
+    "dip90": 44515.14,
+    "dip180": 44795.55,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 66774.56,
+    "satici": "Hepsiburada/BMT MARMARA",
+    "link": "https://www.hepsiburada.com/tcl-65p8l-65-164-ekran-uydu-alicili-4k-ultra-hd-google-smart-qled-tv-p-HBCV0000EQ4AKR?magaza=BMT%20MARMARA",
+    "guvenli": 66774.56
+   }
+  },
+  "tv-65q6c": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 66058.99,
+   "son_fiyat": 66058.99,
+   "karar": "normal",
+   "ist": {
+    "normal": 62999.0,
+    "dip90": 53999.0,
+    "dip180": 53256.04,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 66058.99,
+    "satici": "Amazon Türkiye",
+    "link": "https://www.amazon.com.tr/dp/B0FBWJTCV6?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+    "guvenli": 66058.99
+   }
+  },
+  "tv-65q7d": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 81999.0,
+   "son_fiyat": 81999.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 73999.0,
+    "dip90": 65999.0,
+    "dip180": 68999.0,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 81999.0,
+    "satici": "Trendyol/Trendyol",
+    "link": "https://www.trendyol.com/tcl/65q7d-pro-65-inc-4k-uhd-uydu-alicili-google-sqd-miniled-tv-p-1142677062?merchantId=968",
+    "guvenli": 81999.0
+   }
+  },
+  "tv-65m80-peaq": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 41467.5,
+   "son_fiyat": 41467.5,
+   "karar": "normal",
+   "ist": {
+    "normal": 41681.25,
+    "dip90": 41467.5,
+    "dip180": 41467.5,
+    "dip180_ay": "Ara 2026",
+    "gun": 28
+   },
+   "son": {
+    "fiyat": 41467.5,
+    "satici": "n11/mediamarkt",
+    "link": "https://www.n11.com/urun/peaq-65m80-google-4k-ultra-hd-65-miniled-tv-155131549?magaza=mediamarkt",
+    "guvenli": 41467.5
+   }
+  },
+  "tv-65gq870a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 47750.0,
+   "son_fiyat": 47750.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 48449.19,
+    "dip90": 38399.0,
+    "dip180": 38399.0,
+    "dip180_ay": "Ara 2026",
+    "gun": 56
+   },
+   "son": {
+    "fiyat": 47750.0,
+    "satici": "Hepsiburada/QUIBT",
+    "link": "https://www.hepsiburada.com/grundig-65-gq-870a-65-165-ekran-uydu-alicili-4k-ultra-hd-google-smart-qled-tv-p-HBCV0000PH0FBJ?magaza=QUIBT",
+    "guvenli": 47750.0
+   }
+  },
+  "tv-65gm975": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 67266.34,
+   "son_fiyat": 67266.34,
+   "karar": "bekle",
+   "ist": {
+    "normal": 77234.28,
+    "dip90": 62307.57,
+    "dip180": 62307.57,
+    "dip180_ay": "Kas 2026",
+    "gun": 62
+   },
+   "son": {
+    "fiyat": 67266.34,
+    "satici": "Hepsiburada/Teknosa",
+    "link": "https://www.hepsiburada.com/grundig-grundig-65gm975-65inc-164-cm-4k-uhd-google-smart-qd-miniled-tv-uydu-alicili-p-HBCV0000NJSZN2?magaza=Teknosa",
+    "guvenli": 67266.34
+   }
+  },
+  "tv-65go975a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 74799.0,
+   "son_fiyat": 74799.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 71060.0,
+    "dip90": 62040.0,
+    "dip180": 61750.0,
+    "dip180_ay": "Tem 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 74799.0,
+    "satici": "MediaMarkt",
+    "link": "https://www.mediamarkt.com.tr/tr/product/_grundig-65-go-975a-ss6-1250651.html",
+    "guvenli": 74799.0
+   }
+  },
+  "tv-65go990a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 74563.52,
+   "son_fiyat": 74563.52,
+   "karar": "normal",
+   "ist": {
+    "normal": 75999.1,
+    "dip90": 70679.25,
+    "dip180": 62984.05,
+    "dip180_ay": "Haz 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 74563.52,
+    "satici": "n11/yenidepoo",
+    "link": "https://www.n11.com/urun/grundig-65-go-990a-65-165-ekran-4k-uhd-google-smart-oled-tv-116405396?magaza=yenidepoo",
+    "guvenli": 74563.52
+   }
+  },
+  "tv-65a1065d": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 71899.0,
+   "son_fiyat": 71899.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 71899.0,
+    "dip90": 68499.0,
+    "dip180": 68499.0,
+    "dip180_ay": "Kas 2026",
+    "gun": 50
+   },
+   "son": {
+    "fiyat": 71899.0,
+    "satici": "Beyazesyaevimde",
+    "link": "https://www.beyazesyaevimde.com/arcelik-a-1065-d-imperium-10-serisi-mini-led-65-4k-uhd-google-tv",
+    "guvenli": 71899.0
+   }
+  },
+  "tv-75e8s": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 61110.0,
+   "son_fiyat": 61110.0,
+   "karar": "bekle",
+   "ist": {
+    "normal": 64431.25,
+    "dip90": 54420.42,
+    "dip180": 54431.04,
+    "dip180_ay": "Kas 2026",
+    "gun": 156
+   },
+   "son": {
+    "fiyat": 61110.0,
+    "satici": "n11/mediamarkt",
+    "link": "https://www.n11.com/urun/hisense-75e8s-75-189-ekran-uydu-alicili-smart-4k-uhd-vidaa-uled-miniled-tv-75-149598688?magaza=mediamarkt",
+    "guvenli": 61110.0
+   }
+  },
+  "tv-75u85a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 64999.0,
+   "son_fiyat": 64999.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 59999.0,
+    "dip90": 50999.0,
+    "dip180": 52999.0,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 64999.0,
+    "satici": "Hepsiburada/Hepsiburada",
+    "link": "https://www.hepsiburada.com/iffalcon-75u85a-75-190-ekran-uydu-alicili-4k-ultra-hd-google-qd-miniled-dimming-tv-p-HBCV0000E0QAKC?magaza=Hepsiburada",
+    "guvenli": 64999.0
+   }
+  },
+  "tv-75u95a": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 66149.0,
+   "son_fiyat": 66149.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 64999.0,
+    "dip90": 59999.0,
+    "dip180": 60299.0,
+    "dip180_ay": "Kas 2026",
+    "gun": 180
+   },
+   "son": {
+    "fiyat": 66149.0,
+    "satici": "Amazon Türkiye",
+    "link": "https://www.amazon.com.tr/dp/B0GGB11BY6?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR",
+    "guvenli": 66149.0
+   }
+  },
+  "tv-75u7se": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 68394.81,
+   "son_fiyat": 68394.81,
+   "karar": "normal",
+   "ist": {
+    "normal": 60499.0,
+    "dip90": 60299.1,
+    "dip180": 60299.1,
+    "dip180_ay": "Kas 2026",
+    "gun": 46
+   },
+   "son": {
+    "fiyat": 68394.81,
+    "satici": "idefix/Proof Teknoloji",
+    "link": "https://www.idefix.com/hisense-75u7se-4k-ultra-hd-75-190-ekran-uydu-alicili-smart-mini-led-tv-p-34474285?vendorId=217",
+    "guvenli": 68394.81
+   }
+  },
+  "tv-75m80h": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 70634.15,
+   "son_fiyat": 70634.15,
+   "karar": "normal",
+   "ist": {
+    "normal": 69219.89,
+    "dip90": 55999.0,
+    "dip180": 60999.0,
+    "dip180_ay": "Eki 2026",
+    "gun": 178
+   },
+   "son": {
+    "fiyat": 70634.15,
+    "satici": "Hepsiburada/Hepsiburada",
+    "link": "https://www.hepsiburada.com/samsung-75m80h-75-190-ekran-uydu-alicili-4k-ulta-hd-tizen-mini-led-tv-p-HBCV0000EXC93P?magaza=Hepsiburada",
+    "guvenli": 70634.15
+   }
+  },
+  "tv-nextstar75": {
+   "ilk_kayit": "2026-12-21T22:40:37+03:00",
+   "en_dusuk": 64989.0,
+   "son_fiyat": 64989.0,
+   "karar": "normal",
+   "ist": {
+    "normal": 59899.0,
+    "dip90": 59890.0,
+    "dip180": 59890.0,
+    "dip180_ay": "Kas 2026",
+    "gun": 46
+   },
+   "son": {
+    "fiyat": 64989.0,
+    "satici": "Hepsiburada/Next&NextStar",
+    "link": "https://www.hepsiburada.com/nextstar-ye-75idwp14-75-190-ekran-4k-ultra-hd-144hz-premium-qd-super-miniled-google-tv-p-HBCV0000PWJF08?magaza=Next&NextStar",
+    "guvenli": 64989.0
+   }
   }
  },
  "son_ozet": "2026-12-21",
