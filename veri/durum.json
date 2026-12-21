@@ -81,12 +81,12 @@
   "tv-55c6k": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 47307.96,
-   "son_fiyat": 53994.8,
+   "son_fiyat": 50399.0,
    "son": {
-    "fiyat": 53994.8,
-    "satici": "n11/evimmm",
-    "link": "https://www.n11.com/urun/tcl-55c6k-4k-uhd-qd-miniled-55-144hz-google-tv-91634080?magaza=evimmm",
-    "guvenli": 53994.8
+    "fiyat": 50399.0,
+    "satici": "MediaMarkt",
+    "link": "https://www.mediamarkt.com.tr/tr/product/_tcl-c6k-premium-55-inc-139-ekran-uydu-alicili-smart-4k-uhd-qd-mini-led-tv-1246642.html",
+    "guvenli": 50399.0
    },
    "karar": "normal",
    "ist": {
@@ -234,16 +234,16 @@
   "tv-65c7l": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 80255.16,
-   "son_fiyat": 89999.0,
+   "son_fiyat": 82450.0,
    "son": {
-    "fiyat": 89999.0,
-    "satici": "idefix/BEUtech",
-    "link": "https://www.idefix.com/tcl-65c7l-4k-ultra-hd-65-165-ekran-uydu-alicili-google-smart-sqd-mini-led-tv-p-28947547?vendorId=8372",
-    "guvenli": 89999.0
+    "fiyat": 82450.0,
+    "satici": "n11/mediamarkt",
+    "link": "https://www.n11.com/urun/tcl-65c7l-65-165-ekran-uydu-alicili-smart-4k-sqd-miniled-google-tv-130022729?magaza=mediamarkt",
+    "guvenli": 82450.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 83111.215,
+    "normal": 83001.01000000001,
     "dip90": 77219.0,
     "dip180": 79467.32,
     "dip180_ay": "Kas 2026",
@@ -690,16 +690,16 @@
   "sp-dyson-v12-slim-absolute": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 24999.0,
-   "son_fiyat": 27173.54,
+   "son_fiyat": 27439.0,
    "son": {
-    "fiyat": 27173.54,
-    "satici": "Trendyol/Zitek Bilişim",
-    "link": "https://www.trendyol.com/dyson/v12-detect-slim-absolute-kablosuz-supurge-sari-nikel-p-1172650726?merchantId=820455",
-    "guvenli": 27173.54
+    "fiyat": 27439.0,
+    "satici": "n11/teknosa",
+    "link": "https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=teknosa&renk=gri-sari",
+    "guvenli": 27439.0
    },
    "karar": "normal",
    "ist": {
-    "normal": 27341.02,
+    "normal": 27345.010000000002,
     "dip90": 24999.0,
     "dip180": 26548.05,
     "dip180_ay": "Kas 2026",
@@ -796,12 +796,12 @@
   "ut-tefal-gv9221": {
    "ilk_kayit": "2026-11-15T13:00:32+03:00",
    "en_dusuk": 10849.0,
-   "son_fiyat": 11789.1,
+   "son_fiyat": 11999.0,
    "son": {
-    "fiyat": 11789.1,
-    "satici": "Hepsiburada/FF Grup",
-    "link": "https://www.hepsiburada.com/tefal-gv9221-pro-express-protect-2600-w-buhar-kazanli-utu-yuksek-basinc-damlama-onleme-ve-otomatik-kapanma-ozellikli-beyaz-mavi-p-HBV000013ORNY?magaza=FF%20Grup",
-    "guvenli": 11789.1
+    "fiyat": 11999.0,
+    "satici": "Gumuscudtm.com",
+    "link": "https://www.gumuscudtm.com/urun/tefal-gv9221-e0-pro-express-protect-2600-w-buhar-kazanli-utu",
+    "guvenli": 11999.0
    },
    "karar": "normal",
    "ist": {
