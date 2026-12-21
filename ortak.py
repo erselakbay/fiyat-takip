@@ -2,6 +2,7 @@
 import json
 import re
 import time
+import urllib.error
 import urllib.request
 from datetime import date
 
@@ -19,8 +20,10 @@ def sayfa_getir(url, deneme=3):
         try:
             with urllib.request.urlopen(istek, timeout=30) as yanit:
                 return yanit.read().decode("utf-8", errors="replace")
-        except Exception:
-            if i == deneme - 1:
+        except Exception as e:
+            # 403/404 gibi kalıcı retler tekrar denenmez (beklemek turu uzatır); 429 ve ağ hataları denenir.
+            kalici = isinstance(e, urllib.error.HTTPError) and 400 <= e.code < 500 and e.code != 429
+            if kalici or i == deneme - 1:
                 raise
             time.sleep(5 * (i + 1))
 

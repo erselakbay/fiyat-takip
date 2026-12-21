@@ -171,16 +171,30 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
     return None
 
 
+# Bu turda hata veren mağaza bir daha denenmez (ör. GitHub sunucularına 403). Yoksa her üründe
+# beklenip tur 15 dakikayı aşar ve hiç kayıt yazılmaz (13-21 Aralık'ta böyle oldu).
+KAPALI_MAGAZALAR = set()
+
+
 def dogrudan_teklifler(u, akakce_fiyati):
     """Mağaza sitelerinden (Vatan, MediaMarkt) fiyat. Akakçe'nin %70'inin altı aksesuar/yanlış eşleşme sayılır."""
     sonuc = []
     for magaza in MAGAZALAR:
+        if magaza.__name__ in KAPALI_MAGAZALAR:
+            continue
         try:
             sonuc += [t for t in magaza(u) if t["fiyat"] >= akakce_fiyati * 0.7]
         except Exception as e:
-            print(f"  {u['id']} {magaza.__name__}: {e}", file=sys.stderr)
+            KAPALI_MAGAZALAR.add(magaza.__name__)
+            print(f"  {magaza.__name__} bu tur kapatıldı ({u['id']}: {e})", file=sys.stderr)
         time.sleep(0.5 + random.random())
     return sonuc
+
+
+def kara_liste():
+    """KARA_LISTE (GitHub secret): her satırda bir satıcı adı, Akakçe'de göründüğü gibi (ör. n11/magazaadi).
+    Büyük/küçük harf fark etmez. Depo açık olduğu için liste depoda değil, gizli ayarda durur."""
+    return {s.strip().casefold() for s in os.environ.get("KARA_LISTE", "").splitlines() if s.strip()}
 
 
 def gunluk_ozet(urunler, durum, bugun):
@@ -233,6 +247,7 @@ def main():
 
     yeni_dosya = not FIYATLAR.exists()
     hatalar = []
+    yasakli = kara_liste()
     with FIYATLAR.open("a", newline="", encoding="utf-8") as f:
         yazici = csv.writer(f)
         if yeni_dosya:
@@ -247,6 +262,10 @@ def main():
                 continue
             if not teklifler:
                 hatalar.append(f"{u['id']}: teklif bulunamadı")
+                continue
+            teklifler = [t for t in teklifler if t["satici"].casefold() not in yasakli]
+            if not teklifler:
+                hatalar.append(f"{u['id']}: sadece kara listedeki satıcılar var")
                 continue
             teklifler += dogrudan_teklifler(u, teklifler[0]["fiyat"])
             teklifler.sort(key=lambda t: t["fiyat"])

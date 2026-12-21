@@ -25,6 +25,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          KARA_LISTE: ${{ secrets.KARA_LISTE }}
         run: python takip.py
       - name: Veriyi kaydet
         run: |
