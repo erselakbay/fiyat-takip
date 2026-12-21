@@ -6,7 +6,7 @@ Her ürün Akakçe'nin son 6 aylık fiyat geçmişine göre değerlendirilir:
 - 🟡 Bekle: normalden en az %3 ucuz ama dipte değil
 - ⚪ Normal: geri kalanlar
 
-Anlık bildirim: ürün 🟢'ye geçince veya %7+ ani düşüşle normalin en az %5 altına inince.
+Anlık bildirim: ürün 🟢'ye geçince veya %7+ ani düşüşle normalin en az %5 altına ve 3 ayın dibine %10 yakına inince.
 Her sabah 09:00'dan sonraki ilk çalışmada günlük özet gönderilir.
 """
 import bisect
@@ -34,6 +34,7 @@ TR = timezone(timedelta(hours=3))
 ETIKETLI_SATICILAR = {"kapidakifirsat": "Kapıdaki Fırsat"}
 OZEL_GUNLER = [("Efsane Cuma", date(2026, 11, 27))]
 ANI_DUSUS_ESIGI = 0.93
+ANI_DUSUS_DIBE_YAKINLIK = 1.10  # 3 ayın dibinin en fazla %10 üstü
 OZET_SURUMU = 2  # özet biçimi değişince aynı gün yeniden gönderilsin diye
 AYLAR = ["", "Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"]
 
@@ -150,8 +151,10 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
     if kod == "al" and d.get("karar") not in (None, "al"):
         sebepler.append("🟢 <b>Alınabilir seviyeye indi</b>")
     # Ani düşüş sadece gerçek bir indirime iniyorsa önemli; zamdan geri dönüş veya hâlâ pahalı fiyat değil.
+    # Ayrıca son 3 ayın dibine en fazla %10 uzak olmalı (64 bine düşen ama 51 bini görmüş TV haber değil).
     if ("son_fiyat" in d and fiyat <= d["son_fiyat"] * ANI_DUSUS_ESIGI
-            and ist["gun"] >= 30 and fiyat <= ist["normal"] * 0.95):
+            and ist["gun"] >= 30 and fiyat <= ist["normal"] * 0.95
+            and fiyat <= ist["dip90"] * ANI_DUSUS_DIBE_YAKINLIK):
         renk, durum = KARAR_RENK[kod]
         sebepler.append(f"{renk} ⚡ <b>Ani düşüş</b> ({durum}): {tl(d['son_fiyat'])} → {tl(fiyat)}")
 
