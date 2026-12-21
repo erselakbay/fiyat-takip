@@ -244,11 +244,18 @@ def yasakli_mi(satici, yasakli):
     return satici in yasakli or satici.rsplit("/", 1)[-1] in yasakli
 
 
-def gunluk_ozet(urunler, durum, bugun):
+def guncel_mi(d, simdi):
+    """Son 24 saatte geçerli teklifle güncellenmiş mi? (Teklifi kalmayan / sadece kara listedeki
+    satıcıda kalan ürünün eski kaydı özete ve durum mesajına girmesin.)"""
+    son = d.get("son_kontrol")
+    return bool(son) and simdi - datetime.fromisoformat(son) < timedelta(hours=24)
+
+
+def gunluk_ozet(urunler, durum, bugun, simdi):
     gruplar = {"al": [], "bekle": [], "normal": []}
     for u in urunler:
         d = durum["urunler"].get(u["id"], {})
-        if "ist" not in d:
+        if "ist" not in d or not guncel_mi(d, simdi):
             continue
         ind = 1 - d["son"]["fiyat"] / d["ist"]["normal"]
         gruplar[d["karar"]].append((ind, u, d))
@@ -319,6 +326,7 @@ def main():
             teklifler.sort(key=lambda t: t["fiyat"])
             d = durum["urunler"].setdefault(u["id"], {})
             mesaj = kontrol_et(u, teklifler, gecmis, d, simdi)
+            d["son_kontrol"] = simdi.isoformat()
             yazici.writerow([simdi.isoformat(), u["id"], teklifler[0]["fiyat"], teklifler[0]["satici"],
                              len(teklifler), d["son"]["guvenli"] or "", teklifler[0]["link"]])
             print(f"{u['id']}: {tl(teklifler[0]['fiyat'])} ({teklifler[0]['satici']}) [{d['karar']}]")
@@ -330,7 +338,7 @@ def main():
     bugun = simdi.date()
     if simdi.hour >= 9 and (durum.get("son_ozet") != bugun.isoformat()
                             or durum.get("ozet_surumu") != OZET_SURUMU):
-        telegram(gunluk_ozet(urunler, durum, bugun))
+        telegram(gunluk_ozet(urunler, durum, bugun, simdi))
         durum["son_ozet"] = bugun.isoformat()
         durum["ozet_surumu"] = OZET_SURUMU
 
@@ -343,7 +351,8 @@ def main():
 
     sayac = {"al": 0, "bekle": 0}
     for u in urunler:
-        k = durum["urunler"].get(u["id"], {}).get("karar")
+        d = durum["urunler"].get(u["id"], {})
+        k = d.get("karar") if guncel_mi(d, simdi) else None
         if k in sayac:
             sayac[k] += 1
     okunan = len(urunler) - len(hatalar)
