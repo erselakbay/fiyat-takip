@@ -50,7 +50,7 @@ def etiket(satici):
     return None
 
 
-def telegram(mesaj):
+def telegram(mesaj, sessiz=False):
     token = os.environ.get("TELEGRAM_TOKEN")
     chat = os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
@@ -67,7 +67,7 @@ def telegram(mesaj):
     for p in parcalar:
         veri = urllib.parse.urlencode({
             "chat_id": chat, "text": p, "parse_mode": "HTML",
-            "disable_web_page_preview": "true",
+            "disable_web_page_preview": "true", "disable_notification": "true" if sessiz else "false",
         }).encode()
         urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", veri, timeout=30)
 
@@ -180,6 +180,11 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
     ist = istatistik(gecmis, fiyat, simdi.date())
     kod, _ = karar(u, fiyat, ist)
 
+    # Bildirdiğimiz bir 🟢 fırsat bittiyse haber ver; yoksa linke tıklayıp eski fiyatı arıyorsun.
+    # Satıcı gidip gelince (Akakçe'de sık olur) aynı fırsat için tekrar tekrar "kapandı" yazmasın.
+    acik_firsat = d.get("karar") == "al" and not d.get("kapanis_bildirildi") and d.get("son_bildirim")
+    eski_satici = d.get("son", {}).get("satici", "")
+
     sebepler = []
     # İlk kayıtta da bildir: listeye yeni eklenen ürün zaten indirimdeyse bir sonraki değişimi beklemeyelim.
     if kod == "al" and d.get("karar") != "al":
@@ -208,12 +213,22 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
 
     if sebepler and (son_bildirim is None or fiyat < son_bildirim * 0.995):
         d["son_bildirim"] = fiyat
+        d.pop("kapanis_bildirildi", None)
         mesaj = "\n".join(sebepler) + "\n\n" + kart(u, d)
         if en_ucuz["satici"].split("/")[0].strip().lower() not in DOGRULANAN_MAGAZALAR:
             # Teknosa, Hepsiburada vb. bizi engelliyor; Akakçe'nin bu mağazalardaki fiyatı saatlerce eski kalabiliyor.
             mesaj += "\n<i>ℹ️ Fiyat Akakçe'den; kampanya bitmiş olabilir, linke tıklayıp mağazada kontrol et.</i>"
-        return mesaj
-    return None
+        magaza, _, satici = en_ucuz["satici"].partition("/")
+        if satici and satici.strip().lower() != magaza.strip().lower():
+            mesaj += (f"\n<i>🏪 Pazaryeri satıcısı ({satici.strip()}): sayfada başka fiyat görürsen "
+                      f"\"Diğer satıcılar\"a bak. Bu tür fiyatlar çoğu zaman dakikalar içinde biter.</i>")
+        return mesaj, False
+    if acik_firsat and kod != "al":
+        d["kapanis_bildirildi"] = True
+        return (f"⌛ <b>Fırsat kapandı</b>: {u['ad']}\n"
+                f"{tl(acik_firsat)} ({eski_satici}) artık yok, en ucuz şimdi "
+                f"<a href=\"{en_ucuz['link']}\">{tl(fiyat)}</a> · {en_ucuz['satici']}"), True
+    return None, False
 
 
 # Bu turda hata veren mağaza bir daha denenmez (ör. GitHub sunucularına 403). Yoksa her üründe
@@ -334,13 +349,13 @@ def main():
             teklifler += dogrudan_teklifler(u, teklifler[0]["fiyat"])
             teklifler.sort(key=lambda t: t["fiyat"])
             d = durum["urunler"].setdefault(u["id"], {})
-            mesaj = kontrol_et(u, teklifler, gecmis, d, simdi)
+            mesaj, sessiz = kontrol_et(u, teklifler, gecmis, d, simdi)
             d["son_kontrol"] = simdi.isoformat()
             yazici.writerow([simdi.isoformat(), u["id"], teklifler[0]["fiyat"], teklifler[0]["satici"],
                              len(teklifler), d["son"]["guvenli"] or "", teklifler[0]["link"]])
             print(f"{u['id']}: {tl(teklifler[0]['fiyat'])} ({teklifler[0]['satici']}) [{d['karar']}]")
             if mesaj:
-                telegram(mesaj)
+                telegram(mesaj, sessiz)
                 giden += 1
             time.sleep(1 + random.random())
 
