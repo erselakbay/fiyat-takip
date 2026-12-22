@@ -168,6 +168,10 @@ def kart(u, d):
     return "\n".join(satirlar)
 
 
+# Bilgisayardaki yerel.py bu mağazalara doğrudan bakıyor; diğerlerinde tek kaynak Akakçe.
+DOGRULANAN_MAGAZALAR = {"vatan", "vatan bilgisayar", "mediamarkt", "amazon", "amazon türkiye", "amazon (site)"}
+
+
 def kontrol_et(u, teklifler, gecmis, d, simdi):
     """Ürün durumunu günceller; anlık bildirim gerekiyorsa mesaj döndürür."""
     en_ucuz = teklifler[0]
@@ -177,7 +181,8 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
     kod, _ = karar(u, fiyat, ist)
 
     sebepler = []
-    if kod == "al" and d.get("karar") not in (None, "al"):
+    # İlk kayıtta da bildir: listeye yeni eklenen ürün zaten indirimdeyse bir sonraki değişimi beklemeyelim.
+    if kod == "al" and d.get("karar") != "al":
         sebepler.append("🟢 <b>Alınabilir seviyeye indi</b>")
     # Ani düşüş sadece gerçek bir indirime iniyorsa önemli; zamdan geri dönüş veya hâlâ pahalı fiyat değil.
     # Ayrıca son 3 ayın dibine en fazla %10 uzak olmalı (64 bine düşen ama 51 bini görmüş TV haber değil).
@@ -203,7 +208,11 @@ def kontrol_et(u, teklifler, gecmis, d, simdi):
 
     if sebepler and (son_bildirim is None or fiyat < son_bildirim * 0.995):
         d["son_bildirim"] = fiyat
-        return "\n".join(sebepler) + "\n\n" + kart(u, d)
+        mesaj = "\n".join(sebepler) + "\n\n" + kart(u, d)
+        if en_ucuz["satici"].split("/")[0].strip().lower() not in DOGRULANAN_MAGAZALAR:
+            # Teknosa, Hepsiburada vb. bizi engelliyor; Akakçe'nin bu mağazalardaki fiyatı saatlerce eski kalabiliyor.
+            mesaj += "\n<i>ℹ️ Fiyat Akakçe'den; kampanya bitmiş olabilir, linke tıklayıp mağazada kontrol et.</i>"
+        return mesaj
     return None
 
 
