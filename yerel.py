@@ -13,6 +13,7 @@ import json
 import os
 import random
 import sys
+import threading
 import time
 import traceback
 import urllib.request
@@ -146,6 +147,15 @@ def main():
         gunluge("önceki tur sürüyor, atlandı")
         return
     kilit.write_text(str(os.getpid()))
+    # Bir site yanıtı damla damla gönderirse urlopen timeout'u hiç dolmuyor ve tur saatlerce asılı kalıyordu
+    # (22.12.2026 21:52). Görev zamanlayıcısı da IgnoreNew yüzünden yeni turları başlatmıyordu. 18 dakikada zorla bitir.
+    def zorla_bitir():
+        gunluge("tur 18 dakikayı aştı, zorla bitirildi")
+        kilit.unlink(missing_ok=True)
+        os._exit(1)
+    bekci = threading.Timer(18 * 60, zorla_bitir)
+    bekci.daemon = True
+    bekci.start()
     try:
         calistir()
     except Exception:
