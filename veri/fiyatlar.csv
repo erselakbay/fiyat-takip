@@ -27339,3 +27339,110 @@ zaman,id,fiyat,satici,teklif_sayisi,guvenli_fiyat,link
 2026-12-25T01:00:25+03:00,ut-rowenta-dg9621,12090.0,Pazarama/English Home,5,12090.0,https://www.pazarama.com/rowenta-eco-steam-pro-dg9621-buhar-kazanli-utu-2800-w-siyah-p-3121040089491?magaza=english-home
 2026-12-25T01:00:25+03:00,ut-tefal-gv9812,14687.08,n11/rasyonel,10,14687.08,https://www.n11.com/urun/tefal-pro-express-vision-gv9812-buhar-kazanli-utu-59783290?magaza=rasyonel&renk=lacivert
 2026-12-25T01:00:25+03:00,ut-philips-psg7200,16017.33,Hepsiburada/Fırsatonline33,10,16017.33,https://www.hepsiburada.com/philips-perfectcare-7000-serisi-psg7200-30-buhar-kazanli-utu-2100-w-optimaltemp-teknolojili-pembe-renk-p-HBCV0000FTUNPE?magaza=F%C4%B1rsatonline33
+2026-12-25T01:20:19+03:00,tv-55p8k,46569.0,MediaMarkt,8,46569.0,https://www.mediamarkt.com.tr/tr/product/_tcl-p8k-55-inc-139-ekran-uydu-alicili-smart-4k-uhd-google-led-tv-1246717.html
+2026-12-25T01:20:19+03:00,tv-55t8d,53999.0,Hepsiburada/Hepsiburada,6,53999.0,https://www.hepsiburada.com/tcl-55t8d-55-139-ekran-uydu-alicili-4k-ultra-hd-google-smart-qd-miniled-dimming-tv-p-HBCV0000EO3Y6G?magaza=Hepsiburada
+2026-12-25T01:20:19+03:00,tv-55qn70f,51899.0,n11/kyateknolojiiletisim,10,51899.0,https://www.n11.com/urun/samsung-55qn70f-55-4k-uhd-smart-neo-qled-tv-81866896?magaza=kyateknolojiiletisim
+2026-12-25T01:20:19+03:00,tv-55c6k,47599.0,MediaMarkt,10,47599.0,https://www.mediamarkt.com.tr/tr/product/_tcl-c6k-premium-55-inc-139-ekran-uydu-alicili-smart-4k-uhd-qd-mini-led-tv-1246642.html
+2026-12-25T01:20:19+03:00,tv-55s85h,72499.0,A101,10,72499.0,https://www.a101.com.tr/elektronik/samsung-qe55s85haextk-55-4k-oled-tv_p-26079732
+2026-12-25T01:20:19+03:00,tv-65t8d,59999.0,Trendyol/Trendyol,10,59999.0,https://www.trendyol.com/tcl/65t8d-65-inc-4k-uhd-uydu-alicili-google-smart-qd-miniled-dimming-tv-p-1142677070?merchantId=968
+2026-12-25T01:20:19+03:00,tv-nextstar65,47999.0,Hepsiburada/Next&NextStar,3,47999.0,https://www.hepsiburada.com/nextstar-ye-65idwp14-65-165-ekran-uydu-alicili-4k-ultra-hd-google-smart-miniled-tv-p-HBCV0000CZBITW?magaza=Next&NextStar
+2026-12-25T01:20:19+03:00,tv-65p8k,53360.0,n11/truvaevaletleri,9,53360.0,https://www.n11.com/urun/tcl-65p8k-65-4k-uhd-google-led-tv-89363623?magaza=truvaevaletleri
+2026-12-25T01:20:19+03:00,tv-65u95a,84000.0,Hepsiburada/Hepsiburada,1,84000.0,https://www.hepsiburada.com/iffalcon-65u95a-65-165-ekran-uydu-alicili-4k-ultra-hd-google-smart-miniled-tv-p-HBCV0000C4Q9BH?magaza=Hepsiburada
+2026-12-25T01:20:19+03:00,tv-65c6k,65779.08,n11/teknolojiankara,10,65779.08,https://www.n11.com/urun/tcl-65c6k-4k-uhd-qd-miniled-65-144hz-google-tv-91634106?magaza=teknolojiankara
+2026-12-25T01:20:19+03:00,tv-65qn70f,74520.0,n11/truvaevaletleri,8,74520.0,https://www.n11.com/urun/samsung-65qn70f-65-4k-uhd-smart-neo-qled-tv-81866912?magaza=truvaevaletleri
+2026-12-25T01:20:19+03:00,tv-65c7l,78000.0,n11/mediamarkt,10,78000.0,https://www.n11.com/urun/tcl-65c7l-65-165-ekran-uydu-alicili-smart-4k-sqd-miniled-google-tv-130022729?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,tv-65s85h,87750.0,n11/mediamarkt,10,87750.0,https://www.n11.com/urun/samsung-65s85h-65-4k-uhd-oled-tv-129955087?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,tv-55qn80h,61649.0,MediaMarkt,10,61649.0,https://www.mediamarkt.com.tr/tr/product/_samsung-s85h-65-inc-165-ekran-uydu-alicili-smart-4k-vision-ai-oled-tv-2026-1254832.html
+2026-12-25T01:20:19+03:00,tv-55m80h,50399.0,Samsung,10,50399.0,https://publicis.link/samsung-akakce-ca9b8d37d57c55-18149b
+2026-12-25T01:20:19+03:00,tv-55e8s,37293.75,n11/mediamarkt,8,37293.75,https://www.n11.com/urun/hisense-55e8s-55-139-ekran-uydu-alicili-smart-4k-uhd-vidaa-uled-mini-led-tv-139178230?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,tv-55u7se,54998.99,Pttavm/Proof Teknoloji,10,54998.99,https://www.pttavm.com/hisense-55u7se-uled-4k-miniled-144hz-55-smart-tv-p-PT0GT6CCEYWOWX?variantSku=PT0GT6CCEYWOWW&merchantId=129788
+2026-12-25T01:20:19+03:00,tv-55u75a,33999.0,Hepsiburada/Hepsiburada,1,33999.0,https://www.hepsiburada.com/iffalcon-55u75a-55-139-ekran-uydu-alicili-4k-ultra-hd-google-qled-tv-p-HBCV0000C4Q9BB?magaza=Hepsiburada
+2026-12-25T01:20:19+03:00,tv-55p8l,45309.08,n11/teknolojiankara,10,45309.08,https://www.n11.com/urun/tcl-55p8l-55-239-ekran-uydu-alicili-smart-4k-premium-google-qled-tv-129883370?magaza=teknolojiankara
+2026-12-25T01:20:19+03:00,tv-55q6c,45999.0,Trendyol/Trendyol,10,45999.0,https://www.trendyol.com/tcl/55q6c-55-139-ekran-uydu-alicili-4k-ultra-hd-smart-qd-mini-led-google-tv-p-940343532?merchantId=968
+2026-12-25T01:20:19+03:00,tv-55mg7c15,39697.06,Hepsiburada/MODERN GSM,3,39697.06,https://www.hepsiburada.com/thomson-55mg7c15-55-inc-139-cm-4k-ultra-hd-qd-miniled-google-tv-wifi-dolby-audio-subwoofer-dolby-atmos-dolby-vision-iq-hdmi-p-HBCV00009Z9AYD?magaza=MODERN%20GSM
+2026-12-25T01:20:19+03:00,tv-55m80-peaq,34271.25,n11/mediamarkt,4,34271.25,https://www.n11.com/urun/peaq-55m80-google-4k-ultra-hd-55-miniled-tv-155128787?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,tv-65qn80h,71672.43,n11/teknosa,10,71672.43,https://www.n11.com/urun/samsung-65qn80h-65-4k-uhd-neo-qled-tv-129956795?magaza=teknosa
+2026-12-25T01:20:19+03:00,tv-65m80h,57006.03,n11/teknosa,10,57006.03,https://www.n11.com/urun/samsung-65m80h-65-4k-uhd-miniled-tv-129970822?magaza=teknosa
+2026-12-25T01:20:19+03:00,tv-65e8s,49725.0,n11/mediamarkt,6,49725.0,https://www.n11.com/urun/hisense-65e8s-65-164-ekran-uydu-alicili-smart-4k-uhd-vidaa-uled-mini-led-tv-139177937?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,tv-65u7se,56851.78,n11/proof,8,56851.78,https://www.n11.com/urun/hisense-65u7s-e-65-4k-uled-miniled-vidaa-smart-tv-151383657?magaza=proof
+2026-12-25T01:20:19+03:00,tv-65u85a,49999.0,Hepsiburada/Hepsiburada,2,49999.0,https://www.hepsiburada.com/iffalcon-65u85a-65-165-ekran-uydu-alicili-4k-ultra-hd-google-qd-miniled-dimming-tv-p-HBCV0000E0QAKI?magaza=Hepsiburada
+2026-12-25T01:20:19+03:00,tv-65u75a,43399.0,Hepsiburada/Hepsiburada,3,43399.0,https://www.hepsiburada.com/iffalcon-65u75a-65-165-ekran-uydu-alicili-4k-ultra-hd-google-qled-tv-p-HBCV0000C4Q9BC?magaza=Hepsiburada
+2026-12-25T01:20:19+03:00,tv-65p8l,64598.1,Hepsiburada/BMT MARMARA,5,64598.1,https://www.hepsiburada.com/tcl-65p8l-65-164-ekran-uydu-alicili-4k-ultra-hd-google-smart-qled-tv-p-HBCV0000EQ4AKR?magaza=BMT%20MARMARA
+2026-12-25T01:20:19+03:00,tv-65q6c,64999.0,Amazon Türkiye,1,64999.0,https://www.amazon.com.tr/dp/B0FBWJTCV6?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR
+2026-12-25T01:20:19+03:00,tv-65q7d,73999.0,Trendyol/Trendyol,6,73999.0,https://www.trendyol.com/tcl/65q7d-pro-65-inc-4k-uhd-uydu-alicili-google-sqd-miniled-tv-p-1142677062?merchantId=968
+2026-12-25T01:20:19+03:00,tv-65m80-peaq,41681.25,n11/mediamarkt,3,41681.25,https://www.n11.com/urun/peaq-65m80-google-4k-ultra-hd-65-miniled-tv-155131549?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,tv-75e8s,58012.5,n11/mediamarkt,6,58012.5,https://www.n11.com/urun/hisense-75e8s-75-189-ekran-uydu-alicili-smart-4k-uhd-vidaa-uled-miniled-tv-75-149598688?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,tv-75u85a,57999.0,Hepsiburada/Hepsiburada,2,57999.0,https://www.hepsiburada.com/iffalcon-75u85a-75-190-ekran-uydu-alicili-4k-ultra-hd-google-qd-miniled-dimming-tv-p-HBCV0000E0QAKC?magaza=Hepsiburada
+2026-12-25T01:20:19+03:00,tv-75u95a,69999.0,Hepsiburada/Hepsiburada,3,69999.0,https://www.hepsiburada.com/iffalcon-75u95a-75-190-ekran-uydu-alicili-4k-ultra-hd-google-miniled-tv-p-HBCV0000C4Q9BI?magaza=Hepsiburada
+2026-12-25T01:20:19+03:00,tv-75u7se,64999.0,Amazon Türkiye,6,64999.0,https://www.amazon.com.tr/dp/B0GKPMTBMC?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR
+2026-12-25T01:20:19+03:00,tv-75m80h,72920.25,n11/mediamarkt,10,72920.25,https://www.n11.com/urun/samsung-75m80h-75-4k-uhd-miniled-tv-129968419?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,tv-nextstar75,64989.0,Hepsiburada/Next&NextStar,5,64989.0,https://www.hepsiburada.com/nextstar-ye-75idwp14-75-190-ekran-4k-ultra-hd-144hz-premium-qd-super-miniled-google-tv-p-HBCV0000PWJF08?magaza=Next&NextStar
+2026-12-25T01:20:19+03:00,cm-beko-cmxd9100,28900.0,Anadoluevkonsept.com,7,28900.0,https://www.anadoluevkonsept.com/urun/beko-cmxd-9100-cm-1000-devir-9-kg-camasir-makinesi-2112
+2026-12-25T01:20:19+03:00,cm-arcelik-9100dmx,30876.0,n11/kahramanogullari,10,30876.0,https://www.n11.com/urun/arcelik-9100-dmx-1000-devir-9-kg-camasir-makinesi-51657738?magaza=kahramanogullari
+2026-12-25T01:20:19+03:00,cm-bosch-wga242z0tr,42300.0,Hepsiburada/A+shop,7,42300.0,https://www.hepsiburada.com/bosch-wga242z0tr-a-enerji-sinifi-9-kg-1200-devir-camasir-makinesi-p-HBCV00006O7JK0?magaza=A+shop
+2026-12-25T01:20:19+03:00,cm-samsung-ww90cgc04,26587.08,idefix/Smartevim,10,26587.08,https://www.idefix.com/samsung-ww90cgc04daeah-9-kg-1400-devir-beyaz-camasir-makinesi-p-2182576?vendorId=381
+2026-12-25T01:20:19+03:00,cm-lg-f4t2vymew,26272.06,Hepsiburada/Teknomix,4,26272.06,https://www.hepsiburada.com/lg-f4t2vymew-9-kg-1400-devir-camasir-makinesi-p-HBCV000048VGOF?magaza=Teknomix
+2026-12-25T01:20:19+03:00,cm-profilo-cga252z0tr,31999.0,A101,10,31999.0,https://www.a101.com.tr/elektronik/profilo-cga252z0tr-1200-devir-camasir-makinesi-10-kg_p-26075555
+2026-12-25T01:20:19+03:00,cm-bosch-wga252z0tr,40641.0,n11/canpolmuhendislik,7,40641.0,https://www.n11.com/urun/bosch-wga252z0tr-1200-devir-10-kg-camasir-makinesi-39809185?magaza=canpolmuhendislik
+2026-12-25T01:20:19+03:00,cm-siemens-wg52a203tr,36698.0,n11/kapidakifirsat,10,36998.0,https://www.n11.com/urun/siemens-wg52a203tr-iq300-1200-devir-10-kg-camasir-makinesi-124141333?magaza=kapidakifirsat
+2026-12-25T01:20:19+03:00,cm-beko-cm10121,29650.0,Gencerbeko.com,10,29650.0,https://gencerbeko.com/urun/457100070300
+2026-12-25T01:20:19+03:00,cm-haier-hw90b14939s8,29818.9,Pttavm/Bakırda,6,29818.9,https://www.pttavm.com/haier-hw90-b14939s8-s-9-kg-1400-dev-dak-direct-motion-motor-camasir-makinesi-p-PT0F5F8HW6K3W4?variantSku=PT0ELVIG9DWP0G&merchantId=42350
+2026-12-25T01:20:19+03:00,cm-haier-hw100b14979,27562.28,idefix/Smartevim,10,27562.28,https://www.idefix.com/haier-hw100-b14979-10-kg-1400-devir-camasir-makinesi-p-10333185?vendorId=381
+2026-12-25T01:20:19+03:00,cm-haier-hw100b14367,29327.06,Hepsiburada/Teknofish,10,29327.06,https://www.hepsiburada.com/haier-hw100-b14367eutr-10-kg-wi-fi-baglantili-1400-devir-camasir-makinesi-p-HBCV0000FZLTUN?magaza=Teknofish
+2026-12-25T01:20:19+03:00,cm-haier-hw100bp14929a,21999.0,n11/yakalagelsin,10,21999.0,https://www.n11.com/urun/haier-i-pro-series-1-hw100-bp14929a-s-10-kg-1400-devir-camasir-makinesi-64335053?magaza=yakalagelsin
+2026-12-25T01:20:19+03:00,cm-hoover-hey29b8,17579.0,Trendyol/istereyonXL,10,17579.0,https://www.trendyol.com/hoover/hey-29b8-17-9-kg-1200-devir-camasir-makinesi-p-1158217485?merchantId=1247886
+2026-12-25T01:20:19+03:00,cm-profilo-cga242x3tr,23625.0,Hepsiburada/ENSU,10,23625.0,https://www.hepsiburada.com/profilo-cga242x3tr-9-kg-yikama-kapasiteli-a-enerji-sinifi-1200-devir-camasir-makinesi-p-HBCV00009LQ0DP?magaza=ENSU
+2026-12-25T01:20:19+03:00,cm-profilo-cmn12190tr,25110.0,n11/tumbeyazesyalar,10,25110.0,https://www.n11.com/urun/profilo-cmn12190tr-1200-devir-9-kg-camasir-makinesi-42197312?magaza=tumbeyazesyalar
+2026-12-25T01:20:19+03:00,cm-profilo-cgk242z0tr,29295.0,n11/ceyizpark,10,29295.0,https://www.n11.com/urun/profilo-cgk242z0tr-1200-devir-9-kg-camasir-makinesi-84272312?magaza=ceyizpark
+2026-12-25T01:20:19+03:00,cm-profilo-cga244a0tr,33999.0,Gunaydinmobilya.com,4,33999.0,https://www.gunaydinmobilya.com/urun/profilo-cga244a0tr-9kg-1400-devir-i-dos-camasir-makinesi
+2026-12-25T01:20:19+03:00,cm-bosch-wga242x3tr,28450.0,n11/t-a-home,10,28450.0,https://www.n11.com/urun/bosch-wga242x3tr-1200-devir-9-kg-camasir-makinesi-93034356?magaza=t-a-home
+2026-12-25T01:20:19+03:00,cm-bosch-wan24200tr,33015.0,n11/kaplan-dtm,10,33015.0,https://www.n11.com/urun/bosch-wan24200tr-1200-devir-9-kg-camasir-makinesi-42889706?magaza=kaplan-dtm
+2026-12-25T01:20:19+03:00,cm-samsung-ww90dg6u25,27698.0,n11/timmy,10,27698.0,https://www.n11.com/urun/samsung-ww90dg6u25leah-1400-devir-9-kg-camasir-makinesi-68204021?magaza=timmy
+2026-12-25T01:20:19+03:00,cm-lg-f4v3vyw3we,28427.08,idefix/GALA TEKNOLOJİ,10,28427.08,https://www.idefix.com/lg-f4v3vyw3we-camasir-makinesi-9-kg-yikama-1400-devir-beyaz-p-568260?vendorId=1470
+2026-12-25T01:20:19+03:00,cm-arcelik-9120dmx,30869.0,idefix/Emre Pazarlama,10,30869.0,https://www.idefix.com/arcelik-9120-dmx-1200-devir-9-kg-camasir-makinesi-p-4565337?vendorId=13900
+2026-12-25T01:20:19+03:00,km-hoover-hleh9a2te,16999.0,A101,10,16999.0,https://www.a101.com.tr/elektronik/hoover-hle-h9a2te-17-9-kg-camasir-kurutma-makinesi_p-26042927
+2026-12-25T01:20:19+03:00,km-beko-kmx91,28100.0,n11/sevincbeyazesya,10,28100.0,https://www.n11.com/urun/beko-kmx-91-9-kg-kurutma-makinesi-75777466?magaza=sevincbeyazesya
+2026-12-25T01:20:19+03:00,km-arcelik-901kmp,33558.0,Hepsiburada/enpazar-yılmazer.a.ş,10,33558.0,https://www.hepsiburada.com/arcelik-901-kmp-i-9-kg-kurutma-makinesi-p-HBCV000082VPEZ?magaza=enpazar-y%C4%B1lmazer.a.%C5%9F
+2026-12-25T01:20:19+03:00,km-arcelik-900kmx,30750.0,Ozgergrup.com.tr,6,30750.0,https://ozgergrup.com.tr/urun.html?p=900-kmx-s-kurutma-makinesi
+2026-12-25T01:20:19+03:00,km-bosch-wqj24200tr,36865.0,n11/t-a-home,10,36865.0,https://www.n11.com/urun/bosch-wqj24200tr-kurutma-makinesi-9-kg-beyaz-113170414?magaza=t-a-home
+2026-12-25T01:20:19+03:00,km-siemens-wq42a201tr,36398.0,idefix/Hepsifırsat,10,36398.0,https://www.idefix.com/siemens-wq42a201tr-9-kg-camasir-kurutma-makinesi-p-12020702?vendorId=1467
+2026-12-25T01:20:19+03:00,km-siemens-wq43j2c0tr,41999.0,Hepsiburada/HOMEFORTECH,10,41999.0,https://www.hepsiburada.com/siemens-wq43j2c0tr-iq500-isi-pompali-kurutma-makinesi-9-kg-p-HBCV0000B2EHLB?magaza=HOMEFORTECH
+2026-12-25T01:20:19+03:00,km-hoover-hleh10a2tcex,17728.2,Pazarama/MEDIAMARKT,5,17728.2,https://www.pazarama.com/hoover-hleh10a2tcex-17-10-kg-wi-fi-bluetooth-baglantili-isi-pompali-kurutma-makinesi-p-8059019032252?magaza=mediamarkt
+2026-12-25T01:20:19+03:00,km-profilo-km9611ctr,26399.0,n11/kapidakifirsat,10,26400.0,https://www.n11.com/urun/profilo-km9611ctr-9-kg-isi-pompali-camasir-kurutma-makinesi-68165540?magaza=kapidakifirsat
+2026-12-25T01:20:19+03:00,km-profilo-km09611jtr,25970.0,idefix/ENSU,10,25970.0,https://www.idefix.com/profilo-km09611jtr-d-enerji-sinifi-9-kg-isi-pompali-camasir-kurutma-makinesi-p-18090296?vendorId=6326
+2026-12-25T01:20:19+03:00,km-samsung-dv90dg52a0,28799.0,Beyazesyacarsisi.com,10,28799.0,https://beyazesyacarsisi.com/urun.html?p=samsung-dv90dg52a0aeah-9kg-kurutma-makinesi
+2026-12-25T01:20:19+03:00,km-bosch-wqa24201tr,30099.0,n11/kapidakifirsat,10,30195.0,https://www.n11.com/urun/bosch-serie-4-wqa24201tr-9-kg-isi-pompali-kurutma-makinesi-67400871?magaza=kapidakifirsat
+2026-12-25T01:20:19+03:00,km-haier-hd90a3q979,36306.6,Hepsiburada/Bakırda,6,36306.6,https://www.hepsiburada.com/haier-hd90-a3q979u1-s-9-kg-wi-fi-baglantili-isi-pompali-kurutma-makinesi-p-HBCV00004L931J?magaza=Bak%C4%B1rda
+2026-12-25T01:20:19+03:00,km-grundig-gpdh9634,28199.06,Hepsiburada/EŞYA MARKETİ,2,28199.06,https://www.hepsiburada.com/grundig-gpdh-9634-a-enerji-sinifi-9-kg-isi-pompali-kurutma-makinesi-beyaz-p-HBCV000046VKQB?magaza=E%C5%9EYA%20MARKET%C4%B0
+2026-12-25T01:20:19+03:00,km-vestel-kmi97201,30900.0,Gürkan Dtm,1,30900.0,https://www.gurkandtm.com/urun/kmi-97201-9-kg-kurutma-makinesi
+2026-12-25T01:20:19+03:00,km-electrolux-ew7d394uct,51763.92,Hepsiburada/Eco Evaletleri,1,51763.92,https://www.hepsiburada.com/electrolux-ew7d394uct-delicatecare-700-9-kg-inverter-wi-fi-isi-pompali-kurutma-makinesi-p-HBCV000083VGDT?magaza=Eco%20Evaletleri
+2026-12-25T01:20:19+03:00,bm-profilo-bms521v1,27063.0,n11/sefaconcept,3,27063.0,https://www.n11.com/urun/profilo-bms521v1-5-programli-14-kisilik-bulasik-makinesi-37622188?magaza=sefaconcept
+2026-12-25T01:20:19+03:00,bm-bosch-sms8ydi82t,61900.0,n11/kapidakifirsat,10,62123.07,https://www.n11.com/urun/bosch-sms8ydi82t-8-programli-13-kisilik-bulasik-makinesi-37333174?magaza=kapidakifirsat
+2026-12-25T01:20:19+03:00,bm-hoover-hf5b2s1px,23499.0,A101,10,23499.0,https://www.a101.com.tr/elektronik/hoover-hf-5b2s1px-17-10-programli-bulasik-makinesi_p-26048743
+2026-12-25T01:20:19+03:00,bm-lg-dfc513fv,29049.92,idefix/Gala Dayanıklı Tüketim Ma,10,29049.92,https://www.idefix.com/lg-dfc513fv-9-programli-bulasik-makinesi-p-6549715?vendorId=395
+2026-12-25T01:20:19+03:00,bm-samsung-dw60dg560,29040.0,n11/big-magaza,10,29040.0,https://www.n11.com/urun/samsung-dw60dg560fsrtr-6-program-14-kisilik-bulasik-makinesi-55198630?magaza=big-magaza
+2026-12-25T01:20:19+03:00,bm-bosch-sms4imw62t,31399.0,idefix/YuvamTek,10,31399.0,https://www.idefix.com/bosch-sms4imw62t-6-programli-beyaz-bulasik-makinesi-p-1929867?vendorId=23397
+2026-12-25T01:20:19+03:00,bm-bosch-sms4emw63t,32998.0,idefix/Hepsifırsat,10,32998.0,https://www.idefix.com/bosch-sms4emw63t-6-programli-bulasik-makinesi-p-33813772?vendorId=1467
+2026-12-25T01:20:19+03:00,bm-electrolux-esm48310sx,32689.44,Hepsiburada/Veyisoğlu,10,32689.44,https://www.hepsiburada.com/electrolux-esm48310sx-d-enerji-sinifi-8-program-14-kisilik-bulasik-makinesi-inox-p-HBCV00004ROOGL?magaza=Veyiso%C4%9Flu
+2026-12-25T01:20:19+03:00,bm-profilo-bms682v7,32799.0,n11/kapidakifirsat,10,34767.75,https://www.n11.com/urun/profilo-bms682v7-6-programli-13-kisilik-bulasik-makinesi-37620834?magaza=kapidakifirsat
+2026-12-25T01:20:19+03:00,bm-profilo-bms613v5,35720.0,Hepsiburada/EROĞLU MAĞAZACILIK,6,35720.0,https://www.hepsiburada.com/profilo-bms613v5-solo-bulasik-makinesi-60-cm-gri-p-HBCV0000C4KY0N?magaza=ERO%C4%9ELU%20MA%C4%9EAZACILIK
+2026-12-25T01:20:19+03:00,bm-siemens-sn23ew63mt,34184.12,Hepsiburada/Sigma Elektronik,8,34184.12,https://www.hepsiburada.com/siemens-sn23ew63mt-iq300-solo-bulasik-makinesi-beyaz-p-HBCV0000M4EGTV?magaza=Sigma%20Elektronik
+2026-12-25T01:20:19+03:00,bm-electrolux-esm89300sx,37128.96,Hepsiburada/Eco Evaletleri,10,37128.96,https://www.hepsiburada.com/electrolux-esm89300sx-d-enerji-sinifi-8-programli-14-kisilik-bulasik-makinesi-inox-p-HBCV00004QN61R?magaza=Eco%20Evaletleri
+2026-12-25T01:20:19+03:00,bm-lg-dfc435fp,37600.0,Hepsiburada/isdedgrup,10,37600.0,https://www.hepsiburada.com/lg-dfc435fp-b-enerji-sinifi-10-programli-bulasik-makinesi-p-HBCV00006U3Z00?magaza=isdedgrup
+2026-12-25T01:20:19+03:00,bm-bosch-sms6emi63t,39948.0,n11/bayramlardtm,10,39948.0,https://www.n11.com/urun/bosch-sms6emi63t-6-programli-13-kisilik-bulasik-makinesi-93630458?magaza=bayramlardtm
+2026-12-25T01:20:19+03:00,sp-dyson-v15-absolute,30999.0,Hepsiburada/Dyson Türkiye,10,30999.0,https://www.hepsiburada.com/dyson-v15-detect-absolute-kablosuz-supurge-p-HBCV0000GDX6YF?magaza=Dyson%20T%C3%BCrkiye
+2026-12-25T01:20:19+03:00,sp-dyson-v12-slim-absolute,27699.0,n11/teknosa,10,27699.0,https://www.n11.com/urun/dyson-v12-detect-slim-absolute-545-w-akulu-elektrikli-supurge-137371800?magaza=teknosa&renk=gri-sari
+2026-12-25T01:20:19+03:00,sp-dyson-v12s-submarine,26988.0,n11/elektroshopping,10,26988.0,https://www.n11.com/urun/dyson-v12s-detect-slim-submarine-islak-kuru-sarjli-dikey-supurge-119387808?magaza=elektroshopping&renk=gri
+2026-12-25T01:20:19+03:00,sp-dyson-v15s-submarine,30669.0,n11/saturnteknolojik,10,30669.0,https://www.n11.com/urun/dyson-v15s-detect-submarine-islakkuru-kablosuz-supurge-130408265?magaza=saturnteknolojik&renk=sari
+2026-12-25T01:20:19+03:00,sp-dyson-v16-piston,41399.0,Amazon Türkiye,10,41399.0,https://www.amazon.com.tr/dp/B0FZWJ5MFS?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR
+2026-12-25T01:20:19+03:00,ut-tefal-fv2844,2244.5,Hepsiburada/e-koz,10,2244.5,https://www.hepsiburada.com/tefal-fv2844-express-steam-kirisiklik-giderici-2400-watt-buharli-utu-4300007576-p-HBCV00003NMJFA?magaza=e-koz
+2026-12-25T01:20:19+03:00,ut-philips-dst7510,4749.0,Amazon Türkiye,10,4749.0,https://www.amazon.com.tr/dp/B0BRNFKD8P?tag=akakcetr-21&linkCode=ogi&th=1&psc=1&language=tr_TR
+2026-12-25T01:20:19+03:00,ut-philips-dst8050,7890.0,Bakırda,10,7890.0,https://bakirda.com/urun/8000-serisi-azur-buharli-utu-3000w-260-g-turbo-sok-buhar-85-g-dk-surekli-buhar-sifir-yanik-riski-50-ml-su-haznesi-dst8050-20/
+2026-12-25T01:20:19+03:00,ut-tefal-gv9221,11999.0,Gumuscudtm.com,10,11999.0,https://www.gumuscudtm.com/urun/tefal-gv9221-e0-pro-express-protect-2600-w-buhar-kazanli-utu
+2026-12-25T01:20:19+03:00,ut-tefal-gv9230,15195.51,idefix/Pandora Ticaret,10,15195.51,https://www.idefix.com/tefal-pro-express-protect-gv9230-eo-buhar-kazanli-utu-p-437620?vendorId=5945
+2026-12-25T01:20:19+03:00,ut-philips-psg3000,6879.0,n11/saturnteknolojik,10,6879.0,https://www.n11.com/urun/philips-psg300020-2400-w-buhar-jeneratorlu-utu-57875952?magaza=saturnteknolojik&renk=beyaz-mavi
+2026-12-25T01:20:19+03:00,ut-philips-psg6024,11411.14,n11/philife,10,11411.14,https://www.n11.com/urun/philips-psg602430-perfectcare-6000-serisi-buhar-kazanli-utu-42197439?magaza=philife&renk=mor
+2026-12-25T01:20:19+03:00,ut-tefal-sv8152,11619.0,Trendyol/Trendyol,10,11619.0,https://www.trendyol.com/tefal/express-vision-sv8152-buhar-kazanli-utu-p-837806774?merchantId=968
+2026-12-25T01:20:19+03:00,ut-rowenta-dg9621,12090.0,Pazarama/English Home,5,12090.0,https://www.pazarama.com/rowenta-eco-steam-pro-dg9621-buhar-kazanli-utu-2800-w-siyah-p-3121040089491?magaza=english-home
+2026-12-25T01:20:19+03:00,ut-tefal-gv9812,14687.08,n11/rasyonel,10,14687.08,https://www.n11.com/urun/tefal-pro-express-vision-gv9812-buhar-kazanli-utu-59783290?magaza=rasyonel&renk=lacivert
+2026-12-25T01:20:19+03:00,ut-philips-psg7200,16017.33,Hepsiburada/Fırsatonline33,10,16017.33,https://www.hepsiburada.com/philips-perfectcare-7000-serisi-psg7200-30-buhar-kazanli-utu-2100-w-optimaltemp-teknolojili-pembe-renk-p-HBCV0000FTUNPE?magaza=F%C4%B1rsatonline33
