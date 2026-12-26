@@ -2437,6 +2437,7 @@
  },
  "son_ozet": "2026-12-26",
  "ozet_surumu": 2,
- "son_tur": "2026-12-26T13:20:18+03:00",
- "durum_mesaj_id": 207
+ "son_tur": "2026-12-26T13:40:19+03:00",
+ "durum_mesaj_id": 207,
+ "son_hata_bildirimi": "2026-12-26"
 }
